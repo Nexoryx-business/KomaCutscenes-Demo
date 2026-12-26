@@ -4,6 +4,26 @@ Cutscenes for Roblox Studio, made by your AI. You write one sentence, it directs
 
 **Watch `full-version-matrix-breach.mp4` first.** That is what the full version made: 46 seconds, all in Roblox, with 621 real 3D meshes. The whole place is in `matrix-breach/`: run `python3 koma-cutscenes-demo/scripts/check.py --matrix` once (or follow `HOW_TO_OPEN.txt`), open `MatrixBreach.rbxlx`, press Play, then **M**.
 
+## Join the Discord
+
+**https://discord.gg/vca8ZQHF6**
+
+- Get the latest updates first
+- Apply to become a tester
+- Talk with the team
+- Grab free drops and giveaways
+- Get our other free skills, like this one:
+
+### The 1:1 replication skill
+
+Send your AI a picture of a weapon, a pet or almost anything else, and it rebuilds it in Blender as a 3D model for Roblox, as close to 1:1 as it gets. It's free: members unlock it by being active on the Discord.
+
+| Sniper | Rifle | Sword |
+|---|---|---|
+| <a href="koma-cutscenes-demo/showcase/sniper.jpg"><img src="koma-cutscenes-demo/showcase/sniper.jpg" width="270" alt="Sniper: the picture, the 3D model, and the model with effects"></a> | <a href="koma-cutscenes-demo/showcase/rifle.jpg"><img src="koma-cutscenes-demo/showcase/rifle.jpg" width="270" alt="Rifle: the picture, the 3D model, and the model with effects"></a> | <a href="koma-cutscenes-demo/showcase/sword.jpg"><img src="koma-cutscenes-demo/showcase/sword.jpg" width="270" alt="Sword: the picture, the 3D model, and the model with effects"></a> |
+
+Click a picture to see it big. The 3D models are rendered in Blender.
+
 ## What the demo can do
 
 - **Your own cutscene:** up to 10 seconds, one place, one big moment.
