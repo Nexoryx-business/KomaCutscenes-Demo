@@ -6,7 +6,7 @@ Cutscenes for Roblox Studio, made by your AI. You write one sentence, it directs
 
 ## Join the Discord
 
-**https://discord.gg/vca8ZQHF6**
+**https://discord.gg/mJ6R5bQaVF**
 
 - Get the latest updates first
 - Apply to become a tester
