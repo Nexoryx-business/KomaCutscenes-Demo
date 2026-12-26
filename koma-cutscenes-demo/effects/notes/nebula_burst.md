@@ -1,0 +1,13 @@
+# nebula_burst
+
+The original numbers of the whole effect. The file here has the same size and speed, only its Brightness is lower.
+
+Original name in the notes: `FullMoveAssets/Particles/Yinlin/corrup`. How to read the lines and how to resize: `../NOTES.md`.
+
+- **Lightning** @Attachment — tex `10080798513` (4x4 OneShot) · VelPar · LE 1 Br 25 · life 0.6 · EmitCount 0, Rate 3 · speed 0.1 · spread 999,999 · size 3.904±1.654 > 4.532±1.583 · transp 0 · color #ff55ff · rot 0..360 · Z 1 · Locked
+- **Lightning** @Attachment — tex `10080798513` (4x4 OneShot) · VelPar · LE -1 Br 25 · life 0.6 · EmitCount 0, Rate 5 · speed 0.1 · spread 999,999 · size 3.904±1.654 > 4.532±1.583 · transp 0 · color #513aff · rot 0..360 · Z 1 · squash 0.5 · Locked
+- **Lightning** @Attachment — tex `10080798513` (4x4 OneShot) · VelPar · LE 0 Br 5 · life 0.6 · EmitCount 0, Rate 5 · speed 0.1 · spread 999,999 · size 3.904±1.654 > 4.532±1.583 · transp 0 · color #000000 · rot 0..360 · Z 1 · squash -0.5 · Locked
+- **ParticleEmitter** @corrup(Part 2,2,2) — tex `15316365653` · Facing · LE 1 Br 25 · life 0.05..0.2 · EmitCount 25, Rate 75 · speed 0 · spread 360,-360 · drag 5 · size 0:0, 0.502:1.562±0.408, 1:0 · transp 0 · color #ff55ff · rot 90 · Z 1.45 · squash 0:0, 0.092:0.506±0.333, 0.198:-0.493±0.426, 0.3:0.513±0.32, 0.396:-0.48±0.412, 0.5:0.507±0.307, 0.598:-0.473±0.453, 0.698:0.507±0.373, 0.796:-0.553±0.413, 0.904:0.44±0.387, 1:0
+- **Lightning 4** @corrup(Part 2,2,2) — tex `13780092154` (4x4 OneShot) · VelPar · LE 1 Br 25 · life 0.141..0.424 · EmitCount 2, Rate 5 · speed 0.002 · spread -360,360 · drag 5 · size 0:0, 0.2:4.093, 0.4:5.07, 0.6:5.517, 0.8:5.697, 1:5.715 · transp 0:0, 0.1:0.085, 0.2:0.163, 0.3:0.24, 0.4:0.319, 0.5:0.402, 0.6:0.492, 0.7:0.591, 0.8:0.702, 0.9:0.834, 1:1 · color #ff55ff · rot -360..360 · squash 0 > -0.113±0.637 · Locked
+- **Lightning Debris** @corrup(Part 2,2,2) — tex `14354125704` (4x4 OneShot startRandom) · Facing · LE -2 Br 25 · life 0.342..0.643 · EmitCount 30, Rate 50 · speed 0.001..228.64 · spread -360,360 · drag 90 · size 0.953±0.762 > 0.953±0.762 · transp 0:0, 0.1:0.085, 0.2:0.163, 0.3:0.24, 0.4:0.319, 0.5:0.402, 0.6:0.492, 0.7:0.591, 0.8:0.702, 0.9:0.834, 1:1 · color #513aff · rot -360..360 · Z 1.583 · Box/Volume/InAndOut partial 2 · Locked · emitFace Front
+- **Lightning 5** @corrup(Part 2,2,2) — tex `11862051043` (4x4 OneShot startRandom) · VelPar · LE -2 Br 25 · life 0.341..0.424 · EmitCount 2, Rate 5 · speed 0.002 · spread -360,360 · drag 5 · size 0:0, 0.2:4.093, 0.4:5.07, 0.6:5.517, 0.8:5.697, 1:5.715 · transp 0:0, 0.1:0.085, 0.2:0.163, 0.3:0.24, 0.4:0.319, 0.5:0.402, 0.6:0.492, 0.7:0.591, 0.8:0.702, 0.9:0.834, 1:1 · color #513aff · rot -360..360 · squash 0 > -0.113±0.637 · Locked

@@ -1,0 +1,4504 @@
+{
+ "ambience_air_release": {
+  "file": "ambience_air_release.flac",
+  "seconds": 17.83,
+  "tags": [
+   "air",
+   "air-pressure",
+   "air-release",
+   "brake",
+   "cooker",
+   "deflate",
+   "evaporation",
+   "hiss",
+   "piston",
+   "poison"
+  ],
+  "by": "brunoboselli",
+  "source": "https://freesound.org/people/brunoboselli/sounds/457294/",
+  "licence": "CC0 1.0"
+ },
+ "ambience_big_cave": {
+  "file": "ambience_big_cave.flac",
+  "seconds": 5.57,
+  "tags": [
+   "ambiance",
+   "ambience",
+   "ambient",
+   "atmo",
+   "atmos",
+   "atmosphere",
+   "background",
+   "background-sound",
+   "cave",
+   "fantasy"
+  ],
+  "by": "szegvari",
+  "source": "https://freesound.org/people/szegvari/sounds/514500/",
+  "licence": "CC0 1.0"
+ },
+ "ambience_empty_city": {
+  "file": "ambience_empty_city.flac",
+  "seconds": 14.62,
+  "tags": [
+   "ambient",
+   "city",
+   "empty",
+   "field-recording",
+   "hall",
+   "indoor",
+   "large-room",
+   "museum",
+   "wide"
+  ],
+  "by": "blaukreuz",
+  "source": "https://freesound.org/people/blaukreuz/sounds/79701/",
+  "licence": "CC0 1.0"
+ },
+ "ambience_soft_breeze": {
+  "file": "ambience_soft_breeze.flac",
+  "seconds": 8.67,
+  "tags": [
+   "air",
+   "atmosphere",
+   "blow",
+   "blowing",
+   "breeze",
+   "wind",
+   "windy"
+  ],
+  "by": "Vrymaa",
+  "source": "https://freesound.org/people/Vrymaa/sounds/734663/",
+  "licence": "CC0 1.0"
+ },
+ "body_damage": {
+  "file": "body_damage.flac",
+  "seconds": 0.74,
+  "tags": [
+   "Body",
+   "Damage",
+   "Flesh",
+   "Impact"
+  ],
+  "by": "modusmogulus",
+  "source": "https://freesound.org/people/modusmogulus/sounds/779805/",
+  "licence": "CC0 1.0"
+ },
+ "body_fall": {
+  "file": "body_fall.flac",
+  "seconds": 1.33,
+  "tags": [
+   "body",
+   "clumsy",
+   "fall",
+   "ground"
+  ],
+  "by": "magnuswaker",
+  "source": "https://freesound.org/people/magnuswaker/sounds/614064/",
+  "licence": "CC0 1.0"
+ },
+ "body_fall_impacts": {
+  "file": "body_fall_impacts.flac",
+  "seconds": 3.3,
+  "tags": [
+   "Animation",
+   "Cinematic",
+   "Cloth",
+   "Fall",
+   "Foley",
+   "Hands",
+   "Hit",
+   "Impact",
+   "Movement",
+   "SFX"
+  ],
+  "by": "SeanPorio",
+  "source": "https://freesound.org/people/SeanPorio/sounds/519262/",
+  "licence": "CC0 1.0"
+ },
+ "body_fall_stage": {
+  "file": "body_fall_stage.flac",
+  "seconds": 2.37,
+  "tags": [
+   "Body",
+   "Echo",
+   "Reverb",
+   "Sandbag",
+   "Stage",
+   "ZoomH2n"
+  ],
+  "by": "genel",
+  "source": "https://freesound.org/people/genel/sounds/395025/",
+  "licence": "CC0 1.0"
+ },
+ "body_fall_thump": {
+  "file": "body_fall_thump.flac",
+  "seconds": 1.72,
+  "tags": [
+   "bodyfall",
+   "motorcycle",
+   "seat",
+   "thump"
+  ],
+  "by": "kyles",
+  "source": "https://freesound.org/people/kyles/sounds/454418/",
+  "licence": "CC0 1.0"
+ },
+ "body_hand": {
+  "file": "body_hand.ogg",
+  "seconds": 0.93,
+  "tags": [
+   "attack",
+   "block",
+   "body",
+   "fight",
+   "fist",
+   "flesh",
+   "hand",
+   "hit",
+   "kick",
+   "leg"
+  ],
+  "by": "ihitokage",
+  "source": "https://freesound.org/people/ihitokage/sounds/395357/",
+  "licence": "CC0 1.0"
+ },
+ "body_slide_wall": {
+  "file": "body_slide_wall.flac",
+  "seconds": 1.86,
+  "tags": [
+   "body",
+   "falls-down",
+   "hit",
+   "slide",
+   "wall"
+  ],
+  "by": "maatre",
+  "source": "https://freesound.org/people/maatre/sounds/735421/",
+  "licence": "CC0 1.0"
+ },
+ "body_smack": {
+  "file": "body_smack.flac",
+  "seconds": 0.25,
+  "tags": [
+   "fight",
+   "fist",
+   "flesh",
+   "hit",
+   "impact",
+   "punch",
+   "slap",
+   "smack",
+   "thwack"
+  ],
+  "by": "G40X",
+  "source": "https://freesound.org/people/G40X/sounds/770176/",
+  "licence": "CC0 1.0"
+ },
+ "cloth_flaps": {
+  "file": "cloth_flaps.flac",
+  "seconds": 6.49,
+  "tags": [
+   "cloth",
+   "fabric",
+   "flag",
+   "flap",
+   "quick",
+   "sfx"
+  ],
+  "by": "Maraboop",
+  "source": "https://freesound.org/people/Maraboop/sounds/844390/",
+  "licence": "CC0 1.0"
+ },
+ "cloth_rustle_b": {
+  "file": "cloth_rustle_b.flac",
+  "seconds": 0.94,
+  "tags": [
+   "air",
+   "cape",
+   "cloth",
+   "clothes",
+   "coat",
+   "feathers",
+   "flap",
+   "fly",
+   "jacket",
+   "jump"
+  ],
+  "by": "brandondelehoy",
+  "source": "https://freesound.org/people/brandondelehoy/sounds/494790/",
+  "licence": "CC0 1.0"
+ },
+ "cloth_rustle_c": {
+  "file": "cloth_rustle_c.flac",
+  "seconds": 1.22,
+  "tags": [
+   "air",
+   "cape",
+   "cloth",
+   "clothes",
+   "coat",
+   "feathers",
+   "flap",
+   "fly",
+   "jacket",
+   "jump"
+  ],
+  "by": "brandondelehoy",
+  "source": "https://freesound.org/people/brandondelehoy/sounds/494791/",
+  "licence": "CC0 1.0"
+ },
+ "cloth_rustle_d": {
+  "file": "cloth_rustle_d.flac",
+  "seconds": 1.11,
+  "tags": [
+   "air",
+   "cape",
+   "cloth",
+   "clothes",
+   "coat",
+   "feathers",
+   "flap",
+   "fly",
+   "jacket",
+   "jump"
+  ],
+  "by": "brandondelehoy",
+  "source": "https://freesound.org/people/brandondelehoy/sounds/494795/",
+  "licence": "CC0 1.0"
+ },
+ "cloth_rustle_e": {
+  "file": "cloth_rustle_e.flac",
+  "seconds": 0.97,
+  "tags": [
+   "air",
+   "cape",
+   "cloth",
+   "clothes",
+   "coat",
+   "feathers",
+   "flap",
+   "fly",
+   "jacket",
+   "jump"
+  ],
+  "by": "brandondelehoy",
+  "source": "https://freesound.org/people/brandondelehoy/sounds/494796/",
+  "licence": "CC0 1.0"
+ },
+ "creature_alligator": {
+  "file": "creature_alligator.flac",
+  "seconds": 9.88,
+  "tags": [
+   "Alligator",
+   "animal",
+   "guttural"
+  ],
+  "by": "D.jones",
+  "source": "https://freesound.org/people/D.jones/sounds/527844/",
+  "licence": "CC0 1.0"
+ },
+ "creature_angry_beast": {
+  "file": "creature_angry_beast.flac",
+  "seconds": 13.06,
+  "tags": [
+   "Angry-beast",
+   "angry",
+   "angry-monster",
+   "animal",
+   "bear",
+   "beast",
+   "big-angry-monster",
+   "deep",
+   "growl",
+   "growling"
+  ],
+  "by": "husky70",
+  "source": "https://freesound.org/people/husky70/sounds/170454/",
+  "licence": "CC0 1.0"
+ },
+ "creature_bear": {
+  "file": "creature_bear.flac",
+  "seconds": 5.83,
+  "tags": [
+   "Angry-Bear",
+   "Animal",
+   "Bear",
+   "Bear-Growl",
+   "Bear-Snarl",
+   "Black-Bear",
+   "Field-Recording",
+   "Growl"
+  ],
+  "by": "celldroid",
+  "source": "https://freesound.org/people/celldroid/sounds/763026/",
+  "licence": "CC0 1.0"
+ },
+ "creature_bison": {
+  "file": "creature_bison.flac",
+  "seconds": 4.16,
+  "tags": [
+   "Animal",
+   "Bison",
+   "Yellowstone"
+  ],
+  "by": "timpet55",
+  "source": "https://freesound.org/people/timpet55/sounds/873888/",
+  "licence": "CC0 1.0"
+ },
+ "creature_dragon_growl": {
+  "file": "creature_dragon_growl.flac",
+  "seconds": 6.25,
+  "tags": [
+   "beast",
+   "creature",
+   "dragon",
+   "foreboding",
+   "growl",
+   "growling",
+   "monster",
+   "ominous",
+   "roar",
+   "scary"
+  ],
+  "by": "bevibeldesign",
+  "source": "https://freesound.org/people/bevibeldesign/sounds/315769/",
+  "licence": "CC0 1.0"
+ },
+ "creature_dragon_roar": {
+  "file": "creature_dragon_roar.flac",
+  "seconds": 11.5,
+  "tags": [
+   "Dragon",
+   "Fantasy",
+   "Fire",
+   "Growl",
+   "Monster",
+   "Roar",
+   "Sound-Design"
+  ],
+  "by": "Dreeme",
+  "source": "https://freesound.org/people/Dreeme/sounds/546391/",
+  "licence": "CC0 1.0"
+ },
+ "creature_lion": {
+  "file": "creature_lion.flac",
+  "seconds": 13.2,
+  "tags": [
+   "35mm-Mag",
+   "ANIMALS",
+   "Optical",
+   "Vintage",
+   "WILD-CAT"
+  ],
+  "by": "craigsmith",
+  "source": "https://freesound.org/people/craigsmith/sounds/675442/",
+  "licence": "CC0 1.0"
+ },
+ "creature_monster_breath": {
+  "file": "creature_monster_breath.flac",
+  "seconds": 9.82,
+  "tags": [
+   "Monster",
+   "breathing",
+   "creature",
+   "dinosaur",
+   "dragon",
+   "fx",
+   "monster",
+   "noise",
+   "sf"
+  ],
+  "by": "iut_Paris8",
+  "source": "https://freesound.org/people/iut_Paris8/sounds/567723/",
+  "licence": "CC0 1.0"
+ },
+ "creature_roar": {
+  "file": "creature_roar.flac",
+  "seconds": 5.9,
+  "tags": [
+   "animal",
+   "growl",
+   "growling",
+   "lion",
+   "roaring",
+   "snarl",
+   "tiger",
+   "wild"
+  ],
+  "by": "waxsocks",
+  "source": "https://freesound.org/people/waxsocks/sounds/410343/",
+  "licence": "CC0 1.0"
+ },
+ "creature_snake": {
+  "file": "creature_snake.flac",
+  "seconds": 10.0,
+  "tags": [
+   "Hissing",
+   "Snake",
+   "reptile"
+  ],
+  "by": "JesterWhoo",
+  "source": "https://freesound.org/people/JesterWhoo/sounds/706977/",
+  "licence": "CC0 1.0"
+ },
+ "electric_arc_bed": {
+  "file": "electric_arc_bed.flac",
+  "seconds": 10.71,
+  "tags": [
+   "arc",
+   "charge",
+   "coil",
+   "electric",
+   "electrical",
+   "electricity",
+   "game",
+   "hum",
+   "laboratory",
+   "ladder"
+  ],
+  "by": "harrisonlace",
+  "source": "https://freesound.org/people/harrisonlace/sounds/871766/",
+  "licence": "CC0 1.0"
+ },
+ "electric_bulb_flicker": {
+  "file": "electric_bulb_flicker.flac",
+  "seconds": 5.04,
+  "tags": [
+   "antique",
+   "bulb",
+   "buzz",
+   "buzzing",
+   "click",
+   "crackle",
+   "crackling",
+   "edison",
+   "electric",
+   "electrical"
+  ],
+  "by": "hipoidogs",
+  "source": "https://freesound.org/people/hipoidogs/sounds/866662/",
+  "licence": "CC0 1.0"
+ },
+ "electric_glitch_a": {
+  "file": "electric_glitch_a.ogg",
+  "seconds": 0.02,
+  "tags": [
+   "glitch",
+   "ui"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/interface-sounds",
+  "licence": "CC0 1.0"
+ },
+ "electric_glitch_b": {
+  "file": "electric_glitch_b.ogg",
+  "seconds": 0.03,
+  "tags": [
+   "glitch",
+   "ui"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/interface-sounds",
+  "licence": "CC0 1.0"
+ },
+ "electric_glitch_c": {
+  "file": "electric_glitch_c.ogg",
+  "seconds": 0.01,
+  "tags": [
+   "glitch",
+   "ui"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/interface-sounds",
+  "licence": "CC0 1.0"
+ },
+ "electric_glitch_d": {
+  "file": "electric_glitch_d.ogg",
+  "seconds": 0.02,
+  "tags": [
+   "glitch",
+   "ui"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/interface-sounds",
+  "licence": "CC0 1.0"
+ },
+ "electric_long_crackle": {
+  "file": "electric_long_crackle.flac",
+  "seconds": 1.26,
+  "tags": [
+   "buzz",
+   "crackle",
+   "electric",
+   "electricity",
+   "hum",
+   "reverb",
+   "stereo"
+  ],
+  "by": "ironcross32",
+  "source": "https://freesound.org/people/ironcross32/sounds/582631/",
+  "licence": "CC0 1.0"
+ },
+ "electric_sparks_flying": {
+  "file": "electric_sparks_flying.flac",
+  "seconds": 8.0,
+  "tags": [
+   "broken",
+   "electrical",
+   "electricity",
+   "electronic",
+   "fuse",
+   "fuse-box",
+   "spark",
+   "sparks"
+  ],
+  "by": "Snoops_Audio1",
+  "source": "https://freesound.org/people/Snoops_Audio1/sounds/807671/",
+  "licence": "CC0 1.0"
+ },
+ "electric_static": {
+  "file": "electric_static.flac",
+  "seconds": 5.8,
+  "tags": [
+   "buzz",
+   "cc0",
+   "crackle",
+   "efx",
+   "electric",
+   "electronic",
+   "fizz",
+   "fizzle",
+   "free",
+   "free-to-use"
+  ],
+  "by": "colorsCrimsonTears",
+  "source": "https://freesound.org/people/colorsCrimsonTears/sounds/607405/",
+  "licence": "CC0 1.0"
+ },
+ "electric_stove_sparks": {
+  "file": "electric_stove_sparks.flac",
+  "seconds": 6.02,
+  "tags": [
+   "Stove",
+   "ambient",
+   "buzz",
+   "electric",
+   "electricity",
+   "lamp",
+   "light"
+  ],
+  "by": "giddster",
+  "source": "https://freesound.org/people/giddster/sounds/336527/",
+  "licence": "CC0 1.0"
+ },
+ "electric_zap": {
+  "file": "electric_zap.flac",
+  "seconds": 3.69,
+  "tags": [
+   "bug-killer",
+   "bug-trap",
+   "buzz",
+   "buzzing",
+   "buzzz",
+   "bzz",
+   "electric",
+   "electric-humm",
+   "electricity",
+   "hum"
+  ],
+  "by": "Sadiquecat",
+  "source": "https://freesound.org/people/Sadiquecat/sounds/707648/",
+  "licence": "CC0 1.0"
+ },
+ "energy_mega_charge": {
+  "file": "energy_mega_charge.flac",
+  "seconds": 10.33,
+  "tags": [
+   "Blast",
+   "Cannon",
+   "Charge",
+   "Energy",
+   "Epic",
+   "Gun",
+   "Huge",
+   "Laser",
+   "Mechanical",
+   "Plasma"
+  ],
+  "by": "dpren",
+  "source": "https://freesound.org/people/dpren/sounds/440147/",
+  "licence": "CC0 1.0"
+ },
+ "energy_plasma_gun": {
+  "file": "energy_plasma_gun.flac",
+  "seconds": 4.0,
+  "tags": [
+   "Ball",
+   "Energy",
+   "Gun",
+   "Laser",
+   "Plasma",
+   "Pulse",
+   "Sci-Fi",
+   "Weapon"
+  ],
+  "by": "dpren",
+  "source": "https://freesound.org/people/dpren/sounds/440146/",
+  "licence": "CC0 1.0"
+ },
+ "energy_plasma_impact": {
+  "file": "energy_plasma_impact.flac",
+  "seconds": 3.5,
+  "tags": [
+   "blast",
+   "boom",
+   "boomer",
+   "cinematic",
+   "dark",
+   "design",
+   "filmscore",
+   "impact",
+   "lfe",
+   "movie"
+  ],
+  "by": "johnjohnfm",
+  "source": "https://freesound.org/people/johnjohnfm/sounds/804681/",
+  "licence": "CC0 1.0"
+ },
+ "energy_plasma_lance": {
+  "file": "energy_plasma_lance.flac",
+  "seconds": 4.0,
+  "tags": [
+   "Beam",
+   "Electronic",
+   "Energy",
+   "Gun",
+   "Laser",
+   "Mech",
+   "Plasma",
+   "Pulse",
+   "Sci-Fi",
+   "Weapon"
+  ],
+  "by": "dpren",
+  "source": "https://freesound.org/people/dpren/sounds/440145/",
+  "licence": "CC0 1.0"
+ },
+ "energy_rising_wind": {
+  "file": "energy_rising_wind.flac",
+  "seconds": 11.43,
+  "tags": [
+   "magical",
+   "or",
+   "rising",
+   "sea",
+   "whoosh",
+   "wind"
+  ],
+  "by": "martian",
+  "source": "https://freesound.org/people/martian/sounds/403003/",
+  "licence": "CC0 1.0"
+ },
+ "energy_servo": {
+  "file": "energy_servo.flac",
+  "seconds": 1.25,
+  "tags": [
+   "Animatronic",
+   "Electric",
+   "Machine",
+   "Mechanical",
+   "Motor",
+   "Robot",
+   "Servo"
+  ],
+  "by": "JoontheFloof",
+  "source": "https://freesound.org/people/JoontheFloof/sounds/740246/",
+  "licence": "CC0 1.0"
+ },
+ "energy_vortex": {
+  "file": "energy_vortex.flac",
+  "seconds": 2.52,
+  "tags": [
+   "Reverbatron5000",
+   "vortex",
+   "whoosh"
+  ],
+  "by": "Soonaekoo1-5",
+  "source": "https://freesound.org/people/Soonaekoo1-5/sounds/609395/",
+  "licence": "CC0 1.0"
+ },
+ "energy_vortex_long": {
+  "file": "energy_vortex_long.flac",
+  "seconds": 6.19,
+  "tags": [
+   "FX",
+   "effect",
+   "loop",
+   "seamless",
+   "tornado",
+   "turbulent",
+   "vortex",
+   "wind"
+  ],
+  "by": "BaDoink",
+  "source": "https://freesound.org/people/BaDoink/sounds/567241/",
+  "licence": "CC0 1.0"
+ },
+ "explosion_booming_punchy": {
+  "file": "explosion_booming_punchy.flac",
+  "seconds": 2.99,
+  "tags": [
+   "bomb",
+   "boom",
+   "explosion",
+   "explosive"
+  ],
+  "by": "misosound",
+  "source": "https://freesound.org/people/misosound/sounds/251759/",
+  "licence": "CC0 1.0"
+ },
+ "explosion_combust": {
+  "file": "explosion_combust.flac",
+  "seconds": 2.97,
+  "tags": [
+   "Fire",
+   "Flame",
+   "Whoosh"
+  ],
+  "by": "GrimGrum",
+  "source": "https://freesound.org/people/GrimGrum/sounds/412558/",
+  "licence": "CC0 1.0"
+ },
+ "explosion_fire_burst": {
+  "file": "explosion_fire_burst.flac",
+  "seconds": 0.76,
+  "tags": [
+   "burner",
+   "burning",
+   "burst",
+   "effect",
+   "fire",
+   "fireball",
+   "flame",
+   "flames",
+   "fx",
+   "gas"
+  ],
+  "by": "Za-Games",
+  "source": "https://freesound.org/people/Za-Games/sounds/539972/",
+  "licence": "CC0 1.0"
+ },
+ "explosion_firecracker": {
+  "file": "explosion_firecracker.flac",
+  "seconds": 2.87,
+  "tags": [
+   "firecracker",
+   "firework",
+   "fireworks",
+   "rode",
+   "rode-nt5",
+   "rode-ntg3"
+  ],
+  "by": "Walking.With.Microphones",
+  "source": "https://freesound.org/people/Walking.With.Microphones/sounds/559842/",
+  "licence": "CC0 1.0"
+ },
+ "fire_burning_air": {
+  "file": "fire_burning_air.flac",
+  "seconds": 8.45,
+  "tags": [
+   "air",
+   "aire",
+   "burning",
+   "fire",
+   "flame",
+   "fuego",
+   "panned",
+   "particles",
+   "pass-by",
+   "quemando"
+  ],
+  "by": "sergeeo",
+  "source": "https://freesound.org/people/sergeeo/sounds/242721/",
+  "licence": "CC0 1.0"
+ },
+ "fire_crackling": {
+  "file": "fire_crackling.flac",
+  "seconds": 5.0,
+  "tags": [
+   "Blaze",
+   "Bonfire",
+   "Campfire",
+   "Camping",
+   "Comfort",
+   "Cozy",
+   "Crackling",
+   "Embers",
+   "Fire",
+   "Fireplace"
+  ],
+  "by": "LilMati",
+  "source": "https://freesound.org/people/LilMati/sounds/714566/",
+  "licence": "CC0 1.0"
+ },
+ "glass_break_big": {
+  "file": "glass_break_big.flac",
+  "seconds": 1.28,
+  "tags": [
+   "break",
+   "breaking",
+   "crack",
+   "destroy",
+   "glass",
+   "plate",
+   "shatter",
+   "smash"
+  ],
+  "by": "Johnny97",
+  "source": "https://freesound.org/people/Johnny97/sounds/566448/",
+  "licence": "CC0 1.0"
+ },
+ "glass_break_long": {
+  "file": "glass_break_long.flac",
+  "seconds": 3.54,
+  "tags": [
+   "breaking",
+   "broken",
+   "debris",
+   "glass",
+   "shatter",
+   "smash",
+   "smashing"
+  ],
+  "by": "zxaudiocraft",
+  "source": "https://freesound.org/people/zxaudiocraft/sounds/521340/",
+  "licence": "CC0 1.0"
+ },
+ "glass_break_short": {
+  "file": "glass_break_short.flac",
+  "seconds": 1.98,
+  "tags": [
+   "breaking",
+   "broken",
+   "debris",
+   "glass",
+   "shatter",
+   "smash",
+   "smashing"
+  ],
+  "by": "zxaudiocraft",
+  "source": "https://freesound.org/people/zxaudiocraft/sounds/521342/",
+  "licence": "CC0 1.0"
+ },
+ "glass_debris": {
+  "file": "glass_debris.flac",
+  "seconds": 6.58,
+  "tags": [
+   "breaking",
+   "broken",
+   "debris",
+   "glass",
+   "shatter",
+   "smash",
+   "smashing"
+  ],
+  "by": "zxaudiocraft",
+  "source": "https://freesound.org/people/zxaudiocraft/sounds/521345/",
+  "licence": "CC0 1.0"
+ },
+ "glass_ice_bend": {
+  "file": "glass_ice_bend.flac",
+  "seconds": 0.45,
+  "tags": [
+   "bend",
+   "cold",
+   "crack",
+   "crunch",
+   "footstep",
+   "frozen",
+   "ice",
+   "impact",
+   "lake",
+   "snow"
+  ],
+  "by": "wwstudioswastaken",
+  "source": "https://freesound.org/people/wwstudioswastaken/sounds/621138/",
+  "licence": "CC0 1.0"
+ },
+ "glass_ice_crack_short": {
+  "file": "glass_ice_crack_short.flac",
+  "seconds": 0.7,
+  "tags": [
+   "bone",
+   "bones",
+   "break",
+   "cold",
+   "crack",
+   "crunch",
+   "foley",
+   "footstep",
+   "frozen",
+   "hit"
+  ],
+  "by": "wwstudioswastaken",
+  "source": "https://freesound.org/people/wwstudioswastaken/sounds/624163/",
+  "licence": "CC0 1.0"
+ },
+ "glass_ice_cracking": {
+  "file": "glass_ice_cracking.flac",
+  "seconds": 1.5,
+  "tags": [
+   "OWI",
+   "break",
+   "crack",
+   "crackle",
+   "crunch",
+   "ice",
+   "ice-rack",
+   "icecrack",
+   "icetray",
+   "shatter"
+  ],
+  "by": "getwecked",
+  "source": "https://freesound.org/people/getwecked/sounds/764657/",
+  "licence": "CC0 1.0"
+ },
+ "glass_shatter": {
+  "file": "glass_shatter.flac",
+  "seconds": 2.37,
+  "tags": [
+   "Glass-break",
+   "break-glass",
+   "broken-glass",
+   "glass",
+   "glass-shatter",
+   "glass-shattering",
+   "horror",
+   "shatter",
+   "shatter-glass",
+   "smash-glass"
+  ],
+  "by": "Greg_Surr",
+  "source": "https://freesound.org/people/Greg_Surr/sounds/554564/",
+  "licence": "CC0 1.0"
+ },
+ "glass_smash": {
+  "file": "glass_smash.flac",
+  "seconds": 2.67,
+  "tags": [
+   "break",
+   "crash",
+   "glass",
+   "shatter",
+   "smash"
+  ],
+  "by": "dwswords",
+  "source": "https://freesound.org/people/dwswords/sounds/848312/",
+  "licence": "CC0 1.0"
+ },
+ "ground_cracking_earthquake": {
+  "file": "ground_cracking_earthquake.flac",
+  "seconds": 11.94,
+  "tags": [
+   "cracking",
+   "deep",
+   "earth",
+   "earthquake",
+   "golem",
+   "monster",
+   "quake",
+   "rumble",
+   "shudder",
+   "soil"
+  ],
+  "by": "uagadugu",
+  "source": "https://freesound.org/people/uagadugu/sounds/222521/",
+  "licence": "CC0 1.0"
+ },
+ "ground_debris_falling": {
+  "file": "ground_debris_falling.flac",
+  "seconds": 3.39,
+  "tags": [
+   "Debris",
+   "Dirt",
+   "Falling",
+   "Gravel",
+   "Small",
+   "Stone"
+  ],
+  "by": "Sheyvan",
+  "source": "https://freesound.org/people/Sheyvan/sounds/569745/",
+  "licence": "CC0 1.0"
+ },
+ "ground_jump_land": {
+  "file": "ground_jump_land.flac",
+  "seconds": 0.42,
+  "tags": [
+   "hop",
+   "jump",
+   "landing",
+   "movement"
+  ],
+  "by": "nhill2003",
+  "source": "https://freesound.org/people/nhill2003/sounds/572459/",
+  "licence": "CC0 1.0"
+ },
+ "ground_landing_heavy": {
+  "file": "ground_landing_heavy.flac",
+  "seconds": 0.84,
+  "tags": [
+   "after",
+   "feet",
+   "ground",
+   "jump",
+   "land",
+   "landing"
+  ],
+  "by": "SoundDesignForYou",
+  "source": "https://freesound.org/people/SoundDesignForYou/sounds/646662/",
+  "licence": "CC0 1.0"
+ },
+ "ground_landing_light": {
+  "file": "ground_landing_light.flac",
+  "seconds": 0.32,
+  "tags": [
+   "after",
+   "feet",
+   "ground",
+   "jump",
+   "land",
+   "landing"
+  ],
+  "by": "SoundDesignForYou",
+  "source": "https://freesound.org/people/SoundDesignForYou/sounds/646661/",
+  "licence": "CC0 1.0"
+ },
+ "ground_pebbles": {
+  "file": "ground_pebbles.flac",
+  "seconds": 6.56,
+  "tags": [
+   "collide",
+   "collision",
+   "drop",
+   "fall",
+   "falling",
+   "gravel",
+   "hit",
+   "impact",
+   "pebble",
+   "pebbles"
+  ],
+  "by": "Vrymaa",
+  "source": "https://freesound.org/people/Vrymaa/sounds/734669/",
+  "licence": "CC0 1.0"
+ },
+ "ground_rubble": {
+  "file": "ground_rubble.flac",
+  "seconds": 0.96,
+  "tags": [
+   "Samsung-A51",
+   "bag",
+   "building",
+   "constructing",
+   "construction-site",
+   "demolition",
+   "impact",
+   "inpact",
+   "kick",
+   "phone-recording"
+  ],
+  "by": "Sadiquecat",
+  "source": "https://freesound.org/people/Sadiquecat/sounds/691985/",
+  "licence": "CC0 1.0"
+ },
+ "ground_step_stone_a": {
+  "file": "ground_step_stone_a.flac",
+  "seconds": 0.54,
+  "tags": [
+   "footstep",
+   "shoe",
+   "step",
+   "stone"
+  ],
+  "by": "Wdomino",
+  "source": "https://freesound.org/people/Wdomino/sounds/517136/",
+  "licence": "CC0 1.0"
+ },
+ "ground_step_stone_b": {
+  "file": "ground_step_stone_b.flac",
+  "seconds": 0.44,
+  "tags": [
+   "footstep",
+   "shoe",
+   "step",
+   "stone"
+  ],
+  "by": "Wdomino",
+  "source": "https://freesound.org/people/Wdomino/sounds/517124/",
+  "licence": "CC0 1.0"
+ },
+ "ground_stone_crash": {
+  "file": "ground_stone_crash.flac",
+  "seconds": 2.5,
+  "tags": [
+   "crash",
+   "destruction",
+   "hit",
+   "impact",
+   "stone"
+  ],
+  "by": "discofield",
+  "source": "https://freesound.org/people/discofield/sounds/711657/",
+  "licence": "CC0 1.0"
+ },
+ "ground_stop_on_gravel": {
+  "file": "ground_stop_on_gravel.flac",
+  "seconds": 2.36,
+  "tags": [
+   "abrupt",
+   "fast",
+   "field-recording",
+   "footsteps",
+   "forest",
+   "gravel",
+   "nature",
+   "outdoor",
+   "rocks",
+   "rocky"
+  ],
+  "by": "Vendarro",
+  "source": "https://freesound.org/people/Vendarro/sounds/584322/",
+  "licence": "CC0 1.0"
+ },
+ "ground_stop_on_gravel_b": {
+  "file": "ground_stop_on_gravel_b.flac",
+  "seconds": 2.98,
+  "tags": [
+   "abrupt",
+   "fast",
+   "field-recording",
+   "footsteps",
+   "forest",
+   "gravel",
+   "nature",
+   "outdoor",
+   "rocks",
+   "rocky"
+  ],
+  "by": "Vendarro",
+  "source": "https://freesound.org/people/Vendarro/sounds/584323/",
+  "licence": "CC0 1.0"
+ },
+ "gun_gatling_close": {
+  "file": "gun_gatling_close.flac",
+  "seconds": 7.66,
+  "tags": [
+   "Automatic",
+   "Gatling",
+   "Gun",
+   "Gunshot",
+   "Machine"
+  ],
+  "by": "mikewest",
+  "source": "https://freesound.org/people/mikewest/sounds/239596/",
+  "licence": "CC0 1.0"
+ },
+ "gun_minigun": {
+  "file": "gun_minigun.flac",
+  "seconds": 11.38,
+  "tags": [
+   "barrel",
+   "barrels",
+   "firing",
+   "gatling",
+   "gatling-gun",
+   "gun",
+   "machine-gun",
+   "mini-gun",
+   "minigun",
+   "spin"
+  ],
+  "by": "Steelskull",
+  "source": "https://freesound.org/people/Steelskull/sounds/153492/",
+  "licence": "CC0 1.0"
+ },
+ "gun_overheat": {
+  "file": "gun_overheat.flac",
+  "seconds": 1.51,
+  "tags": [
+   "cooldown",
+   "game",
+   "minigun",
+   "overheat",
+   "video",
+   "weapon"
+  ],
+  "by": "Marregheriti",
+  "source": "https://freesound.org/people/Marregheriti/sounds/266102/",
+  "licence": "CC0 1.0"
+ },
+ "gun_revolver": {
+  "file": "gun_revolver.flac",
+  "seconds": 7.03,
+  "tags": [
+   "fire",
+   "gun",
+   "gunshot",
+   "h5",
+   "hammer",
+   "handun",
+   "pistol",
+   "revolver",
+   "shot",
+   "trigger"
+  ],
+  "by": "Nox_Sound",
+  "source": "https://freesound.org/people/Nox_Sound/sounds/541818/",
+  "licence": "CC0 1.0"
+ },
+ "gun_rifle": {
+  "file": "gun_rifle.flac",
+  "seconds": 2.38,
+  "tags": [
+   "bang",
+   "gun",
+   "gunshot",
+   "shoot",
+   "shooting",
+   "weapon"
+  ],
+  "by": "mahecic",
+  "source": "https://freesound.org/people/mahecic/sounds/812211/",
+  "licence": "CC0 1.0"
+ },
+ "gun_shotgun": {
+  "file": "gun_shotgun.flac",
+  "seconds": 0.92,
+  "tags": [
+   "fire",
+   "firing",
+   "gun",
+   "gunshot",
+   "remington",
+   "remington870",
+   "shoot",
+   "shooting",
+   "shot",
+   "shotgun"
+  ],
+  "by": "areniporgen",
+  "source": "https://freesound.org/people/areniporgen/sounds/702672/",
+  "licence": "CC0 1.0"
+ },
+ "gun_shotgun_echo": {
+  "file": "gun_shotgun_echo.flac",
+  "seconds": 3.16,
+  "tags": [
+   "12",
+   "12g",
+   "fire",
+   "firearm",
+   "firearms",
+   "firing",
+   "gauge",
+   "gun",
+   "gun-shot",
+   "mossberg-500a"
+  ],
+  "by": "AnthonyChan0",
+  "source": "https://freesound.org/people/AnthonyChan0/sounds/159706/",
+  "licence": "CC0 1.0"
+ },
+ "hit_glass_heavy_a": {
+  "file": "hit_glass_heavy_a.ogg",
+  "seconds": 0.24,
+  "tags": [
+   "glass",
+   "heavy",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_glass_heavy_b": {
+  "file": "hit_glass_heavy_b.ogg",
+  "seconds": 0.43,
+  "tags": [
+   "glass",
+   "heavy",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_glass_heavy_c": {
+  "file": "hit_glass_heavy_c.ogg",
+  "seconds": 0.25,
+  "tags": [
+   "glass",
+   "heavy",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_glass_heavy_d": {
+  "file": "hit_glass_heavy_d.ogg",
+  "seconds": 0.17,
+  "tags": [
+   "glass",
+   "heavy",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_metal_heavy_a": {
+  "file": "hit_metal_heavy_a.ogg",
+  "seconds": 0.17,
+  "tags": [
+   "heavy",
+   "impact",
+   "metal"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_metal_heavy_b": {
+  "file": "hit_metal_heavy_b.ogg",
+  "seconds": 0.36,
+  "tags": [
+   "heavy",
+   "impact",
+   "metal"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_metal_heavy_c": {
+  "file": "hit_metal_heavy_c.ogg",
+  "seconds": 0.12,
+  "tags": [
+   "heavy",
+   "impact",
+   "metal"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_metal_heavy_d": {
+  "file": "hit_metal_heavy_d.ogg",
+  "seconds": 0.21,
+  "tags": [
+   "heavy",
+   "impact",
+   "metal"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_metal_medium_a": {
+  "file": "hit_metal_medium_a.ogg",
+  "seconds": 0.27,
+  "tags": [
+   "impact",
+   "medium",
+   "metal"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_metal_medium_b": {
+  "file": "hit_metal_medium_b.ogg",
+  "seconds": 0.14,
+  "tags": [
+   "impact",
+   "medium",
+   "metal"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_metal_medium_c": {
+  "file": "hit_metal_medium_c.ogg",
+  "seconds": 0.12,
+  "tags": [
+   "impact",
+   "medium",
+   "metal"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_metal_medium_d": {
+  "file": "hit_metal_medium_d.ogg",
+  "seconds": 0.25,
+  "tags": [
+   "impact",
+   "medium",
+   "metal"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_mining_a": {
+  "file": "hit_mining_a.ogg",
+  "seconds": 0.94,
+  "tags": [
+   "impact",
+   "mining"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_mining_b": {
+  "file": "hit_mining_b.ogg",
+  "seconds": 0.87,
+  "tags": [
+   "impact",
+   "mining"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_mining_c": {
+  "file": "hit_mining_c.ogg",
+  "seconds": 0.81,
+  "tags": [
+   "impact",
+   "mining"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_mining_d": {
+  "file": "hit_mining_d.ogg",
+  "seconds": 0.99,
+  "tags": [
+   "impact",
+   "mining"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plank_medium_a": {
+  "file": "hit_plank_medium_a.ogg",
+  "seconds": 0.78,
+  "tags": [
+   "impact",
+   "medium",
+   "plank"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plank_medium_b": {
+  "file": "hit_plank_medium_b.ogg",
+  "seconds": 0.78,
+  "tags": [
+   "impact",
+   "medium",
+   "plank"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plank_medium_c": {
+  "file": "hit_plank_medium_c.ogg",
+  "seconds": 0.78,
+  "tags": [
+   "impact",
+   "medium",
+   "plank"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plank_medium_d": {
+  "file": "hit_plank_medium_d.ogg",
+  "seconds": 0.78,
+  "tags": [
+   "impact",
+   "medium",
+   "plank"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_heavy_a": {
+  "file": "hit_plate_heavy_a.ogg",
+  "seconds": 0.49,
+  "tags": [
+   "heavy",
+   "impact",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_heavy_b": {
+  "file": "hit_plate_heavy_b.ogg",
+  "seconds": 0.35,
+  "tags": [
+   "heavy",
+   "impact",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_heavy_c": {
+  "file": "hit_plate_heavy_c.ogg",
+  "seconds": 0.49,
+  "tags": [
+   "heavy",
+   "impact",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_heavy_d": {
+  "file": "hit_plate_heavy_d.ogg",
+  "seconds": 0.35,
+  "tags": [
+   "heavy",
+   "impact",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_light_a": {
+  "file": "hit_plate_light_a.ogg",
+  "seconds": 0.54,
+  "tags": [
+   "impact",
+   "light",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_light_b": {
+  "file": "hit_plate_light_b.ogg",
+  "seconds": 0.66,
+  "tags": [
+   "impact",
+   "light",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_light_c": {
+  "file": "hit_plate_light_c.ogg",
+  "seconds": 0.49,
+  "tags": [
+   "impact",
+   "light",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_light_d": {
+  "file": "hit_plate_light_d.ogg",
+  "seconds": 0.53,
+  "tags": [
+   "impact",
+   "light",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_medium_a": {
+  "file": "hit_plate_medium_a.ogg",
+  "seconds": 0.61,
+  "tags": [
+   "impact",
+   "medium",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_medium_b": {
+  "file": "hit_plate_medium_b.ogg",
+  "seconds": 0.62,
+  "tags": [
+   "impact",
+   "medium",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_medium_c": {
+  "file": "hit_plate_medium_c.ogg",
+  "seconds": 0.52,
+  "tags": [
+   "impact",
+   "medium",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_plate_medium_d": {
+  "file": "hit_plate_medium_d.ogg",
+  "seconds": 0.65,
+  "tags": [
+   "impact",
+   "medium",
+   "plate"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_punch_heavy_a": {
+  "file": "hit_punch_heavy_a.ogg",
+  "seconds": 0.65,
+  "tags": [
+   "heavy",
+   "impact",
+   "punch"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_punch_heavy_b": {
+  "file": "hit_punch_heavy_b.ogg",
+  "seconds": 0.54,
+  "tags": [
+   "heavy",
+   "impact",
+   "punch"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_punch_heavy_c": {
+  "file": "hit_punch_heavy_c.ogg",
+  "seconds": 0.46,
+  "tags": [
+   "heavy",
+   "impact",
+   "punch"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_punch_heavy_d": {
+  "file": "hit_punch_heavy_d.ogg",
+  "seconds": 0.47,
+  "tags": [
+   "heavy",
+   "impact",
+   "punch"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_punch_medium_a": {
+  "file": "hit_punch_medium_a.ogg",
+  "seconds": 0.43,
+  "tags": [
+   "impact",
+   "medium",
+   "punch"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_punch_medium_b": {
+  "file": "hit_punch_medium_b.ogg",
+  "seconds": 0.41,
+  "tags": [
+   "impact",
+   "medium",
+   "punch"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_punch_medium_c": {
+  "file": "hit_punch_medium_c.ogg",
+  "seconds": 0.54,
+  "tags": [
+   "impact",
+   "medium",
+   "punch"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_punch_medium_d": {
+  "file": "hit_punch_medium_d.ogg",
+  "seconds": 0.46,
+  "tags": [
+   "impact",
+   "medium",
+   "punch"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_soft_heavy_a": {
+  "file": "hit_soft_heavy_a.ogg",
+  "seconds": 0.51,
+  "tags": [
+   "heavy",
+   "impact",
+   "soft"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_soft_heavy_b": {
+  "file": "hit_soft_heavy_b.ogg",
+  "seconds": 0.57,
+  "tags": [
+   "heavy",
+   "impact",
+   "soft"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_soft_heavy_c": {
+  "file": "hit_soft_heavy_c.ogg",
+  "seconds": 0.57,
+  "tags": [
+   "heavy",
+   "impact",
+   "soft"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_soft_heavy_d": {
+  "file": "hit_soft_heavy_d.ogg",
+  "seconds": 0.54,
+  "tags": [
+   "heavy",
+   "impact",
+   "soft"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_tin_medium_a": {
+  "file": "hit_tin_medium_a.ogg",
+  "seconds": 0.16,
+  "tags": [
+   "impact",
+   "medium",
+   "tin"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_tin_medium_b": {
+  "file": "hit_tin_medium_b.ogg",
+  "seconds": 0.17,
+  "tags": [
+   "impact",
+   "medium",
+   "tin"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_tin_medium_c": {
+  "file": "hit_tin_medium_c.ogg",
+  "seconds": 0.13,
+  "tags": [
+   "impact",
+   "medium",
+   "tin"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "hit_tin_medium_d": {
+  "file": "hit_tin_medium_d.ogg",
+  "seconds": 0.21,
+  "tags": [
+   "impact",
+   "medium",
+   "tin"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "impact_bright_hit": {
+  "file": "impact_bright_hit.flac",
+  "seconds": 3.5,
+  "tags": [
+   "animation",
+   "anime",
+   "bright",
+   "cartoon",
+   "game",
+   "high",
+   "hit",
+   "impact",
+   "light",
+   "manga"
+  ],
+  "by": "xkeril",
+  "source": "https://freesound.org/people/xkeril/sounds/706203/",
+  "licence": "CC0 1.0"
+ },
+ "impact_car_door": {
+  "file": "impact_car_door.flac",
+  "seconds": 0.58,
+  "tags": [
+   "car-door",
+   "close",
+   "door",
+   "door-slam",
+   "slam"
+  ],
+  "by": "cyoung510",
+  "source": "https://freesound.org/people/cyoung510/sounds/522332/",
+  "licence": "CC0 1.0"
+ },
+ "impact_deep_boom": {
+  "file": "impact_deep_boom.flac",
+  "seconds": 3.19,
+  "tags": [
+   "bass",
+   "big",
+   "blast",
+   "bomb",
+   "boom",
+   "deep",
+   "detonation",
+   "explosion",
+   "explosives",
+   "large"
+  ],
+  "by": "Za-Games",
+  "source": "https://freesound.org/people/Za-Games/sounds/539968/",
+  "licence": "CC0 1.0"
+ },
+ "impact_far_boom": {
+  "file": "impact_far_boom.flac",
+  "seconds": 3.29,
+  "tags": [
+   "away",
+   "big",
+   "boom",
+   "explosion",
+   "far",
+   "large",
+   "off",
+   "rumble"
+  ],
+  "by": "CaCtUs2003",
+  "source": "https://freesound.org/people/CaCtUs2003/sounds/147583/",
+  "licence": "CC0 1.0"
+ },
+ "impact_heavy_impacts": {
+  "file": "impact_heavy_impacts.flac",
+  "seconds": 10.99,
+  "tags": [
+   "big",
+   "boom",
+   "explosion",
+   "fall",
+   "heavy",
+   "impact",
+   "low",
+   "reverb",
+   "thud",
+   "thump"
+  ],
+  "by": "Nightflame",
+  "source": "https://freesound.org/people/Nightflame/sounds/397596/",
+  "licence": "CC0 1.0"
+ },
+ "impact_heavy_metal": {
+  "file": "impact_heavy_metal.flac",
+  "seconds": 2.71,
+  "tags": [
+   "clang",
+   "crowbar",
+   "harsh",
+   "impact",
+   "loud",
+   "metal",
+   "metallic",
+   "strike"
+  ],
+  "by": "magnuswaker",
+  "source": "https://freesound.org/people/magnuswaker/sounds/614062/",
+  "licence": "CC0 1.0"
+ },
+ "impact_metal_plate": {
+  "file": "impact_metal_plate.flac",
+  "seconds": 0.62,
+  "tags": [
+   "anvil",
+   "blacksmith",
+   "clang",
+   "forge",
+   "hammer",
+   "iron",
+   "metal",
+   "plate",
+   "shiny",
+   "steel"
+  ],
+  "by": "loganzsound",
+  "source": "https://freesound.org/people/loganzsound/sounds/784155/",
+  "licence": "CC0 1.0"
+ },
+ "impact_metal_shovel": {
+  "file": "impact_metal_shovel.flac",
+  "seconds": 2.55,
+  "tags": [
+   "SFX",
+   "attack",
+   "battle",
+   "blow",
+   "clang",
+   "fight",
+   "hit",
+   "impact",
+   "iron",
+   "metal"
+  ],
+  "by": "Sadiquecat",
+  "source": "https://freesound.org/people/Sadiquecat/sounds/718749/",
+  "licence": "CC0 1.0"
+ },
+ "impact_reverb": {
+  "file": "impact_reverb.flac",
+  "seconds": 4.63,
+  "tags": [
+   "big",
+   "boom",
+   "cinematic",
+   "dark",
+   "design",
+   "gigantic",
+   "hit",
+   "hits",
+   "huge",
+   "impact"
+  ],
+  "by": "xkeril",
+  "source": "https://freesound.org/people/xkeril/sounds/701309/",
+  "licence": "CC0 1.0"
+ },
+ "impact_rock": {
+  "file": "impact_rock.flac",
+  "seconds": 0.75,
+  "tags": [
+   "Collision",
+   "Impact",
+   "Rock"
+  ],
+  "by": "Pól",
+  "source": "https://freesound.org/people/P%C3%B3l/sounds/385938/",
+  "licence": "CC0 1.0"
+ },
+ "impact_slam_punch": {
+  "file": "impact_slam_punch.flac",
+  "seconds": 0.38,
+  "tags": [
+   "car",
+   "dor",
+   "drum",
+   "hit",
+   "kick",
+   "punch",
+   "slam"
+  ],
+  "by": "diogorusso",
+  "source": "https://freesound.org/people/diogorusso/sounds/659460/",
+  "licence": "CC0 1.0"
+ },
+ "impact_stone_hard": {
+  "file": "impact_stone_hard.flac",
+  "seconds": 3.35,
+  "tags": [
+   "collide",
+   "crush",
+   "crushing",
+   "fall",
+   "hit",
+   "impact",
+   "rock",
+   "rocks",
+   "rolloff",
+   "stone"
+  ],
+  "by": "aerror",
+  "source": "https://freesound.org/people/aerror/sounds/350749/",
+  "licence": "CC0 1.0"
+ },
+ "machine_alien_hum": {
+  "file": "machine_alien_hum.flac",
+  "seconds": 9.02,
+  "tags": [
+   "Hum",
+   "Machine",
+   "Machinery",
+   "Power",
+   "Sci-Fi",
+   "Synthetic"
+  ],
+  "by": "pjborg",
+  "source": "https://freesound.org/people/pjborg/sounds/416321/",
+  "licence": "CC0 1.0"
+ },
+ "machine_door_close_a": {
+  "file": "machine_door_close_a.ogg",
+  "seconds": 0.53,
+  "tags": [
+   "close",
+   "door",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_door_close_b": {
+  "file": "machine_door_close_b.ogg",
+  "seconds": 0.53,
+  "tags": [
+   "close",
+   "door",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_door_close_c": {
+  "file": "machine_door_close_c.ogg",
+  "seconds": 0.53,
+  "tags": [
+   "close",
+   "door",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_door_open_a": {
+  "file": "machine_door_open_a.ogg",
+  "seconds": 0.53,
+  "tags": [
+   "door",
+   "open",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_door_open_b": {
+  "file": "machine_door_open_b.ogg",
+  "seconds": 0.53,
+  "tags": [
+   "door",
+   "open",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_door_open_c": {
+  "file": "machine_door_open_c.ogg",
+  "seconds": 0.53,
+  "tags": [
+   "door",
+   "open",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_explosion_crunch_a": {
+  "file": "machine_explosion_crunch_a.ogg",
+  "seconds": 0.78,
+  "tags": [
+   "crunch",
+   "explosion",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_explosion_crunch_b": {
+  "file": "machine_explosion_crunch_b.ogg",
+  "seconds": 1.36,
+  "tags": [
+   "crunch",
+   "explosion",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_explosion_crunch_c": {
+  "file": "machine_explosion_crunch_c.ogg",
+  "seconds": 1.26,
+  "tags": [
+   "crunch",
+   "explosion",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_low_frequency_explosion_a": {
+  "file": "machine_low_frequency_explosion_a.ogg",
+  "seconds": 2.0,
+  "tags": [
+   "explosion",
+   "frequency",
+   "low",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_low_frequency_explosion_b": {
+  "file": "machine_low_frequency_explosion_b.ogg",
+  "seconds": 1.0,
+  "tags": [
+   "explosion",
+   "frequency",
+   "low",
+   "sci-fi"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_mech_walk": {
+  "file": "machine_mech_walk.flac",
+  "seconds": 6.86,
+  "tags": [
+   "battlemech",
+   "heavy",
+   "hydraulic",
+   "impact",
+   "industrial",
+   "leg",
+   "machine",
+   "machinery",
+   "mech",
+   "mechanical"
+  ],
+  "by": "Breviceps",
+  "source": "https://freesound.org/people/Breviceps/sounds/557594/",
+  "licence": "CC0 1.0"
+ },
+ "machine_robot_step": {
+  "file": "machine_robot_step.flac",
+  "seconds": 2.23,
+  "tags": [
+   "big",
+   "clang",
+   "clank",
+   "deep",
+   "footstep",
+   "futuristic",
+   "giant",
+   "heavy",
+   "impact",
+   "mechanical"
+  ],
+  "by": "AudioPapkin",
+  "source": "https://freesound.org/people/AudioPapkin/sounds/813056/",
+  "licence": "CC0 1.0"
+ },
+ "machine_servo_pair": {
+  "file": "machine_servo_pair.flac",
+  "seconds": 4.79,
+  "tags": [
+   "Electrical",
+   "Field",
+   "Free",
+   "Recording",
+   "SciFi",
+   "Servo"
+  ],
+  "by": "Derrick_Espino",
+  "source": "https://freesound.org/people/Derrick_Espino/sounds/687150/",
+  "licence": "CC0 1.0"
+ },
+ "machine_space_engine_large_a": {
+  "file": "machine_space_engine_large_a.ogg",
+  "seconds": 5.0,
+  "tags": [
+   "engine",
+   "large",
+   "sci-fi",
+   "space"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_space_engine_large_b": {
+  "file": "machine_space_engine_large_b.ogg",
+  "seconds": 5.0,
+  "tags": [
+   "engine",
+   "large",
+   "sci-fi",
+   "space"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_space_engine_large_c": {
+  "file": "machine_space_engine_large_c.ogg",
+  "seconds": 5.0,
+  "tags": [
+   "engine",
+   "large",
+   "sci-fi",
+   "space"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_space_engine_low_a": {
+  "file": "machine_space_engine_low_a.ogg",
+  "seconds": 5.0,
+  "tags": [
+   "engine",
+   "low",
+   "sci-fi",
+   "space"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_space_engine_low_b": {
+  "file": "machine_space_engine_low_b.ogg",
+  "seconds": 5.0,
+  "tags": [
+   "engine",
+   "low",
+   "sci-fi",
+   "space"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_space_engine_low_c": {
+  "file": "machine_space_engine_low_c.ogg",
+  "seconds": 5.0,
+  "tags": [
+   "engine",
+   "low",
+   "sci-fi",
+   "space"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_thruster_fire_a": {
+  "file": "machine_thruster_fire_a.ogg",
+  "seconds": 5.0,
+  "tags": [
+   "fire",
+   "sci-fi",
+   "thruster"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_thruster_fire_b": {
+  "file": "machine_thruster_fire_b.ogg",
+  "seconds": 5.0,
+  "tags": [
+   "fire",
+   "sci-fi",
+   "thruster"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "machine_thruster_fire_c": {
+  "file": "machine_thruster_fire_c.ogg",
+  "seconds": 5.0,
+  "tags": [
+   "fire",
+   "sci-fi",
+   "thruster"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/sci-fi-sounds",
+  "licence": "CC0 1.0"
+ },
+ "metal_hits_high": {
+  "file": "metal_hits_high.flac",
+  "seconds": 5.64,
+  "tags": [
+   "axe",
+   "battle",
+   "blade",
+   "clang",
+   "dagger",
+   "fantasy",
+   "foley",
+   "game",
+   "hit",
+   "impact"
+  ],
+  "by": "xkeril",
+  "source": "https://freesound.org/people/xkeril/sounds/815762/",
+  "licence": "CC0 1.0"
+ },
+ "object_chain_rattle": {
+  "file": "object_chain_rattle.flac",
+  "seconds": 13.16,
+  "tags": [
+   "152",
+   "Chains",
+   "Garcia",
+   "MUS",
+   "Prison",
+   "Rattling",
+   "SAC",
+   "scrape"
+  ],
+  "by": "Kp69606",
+  "source": "https://freesound.org/people/Kp69606/sounds/448917/",
+  "licence": "CC0 1.0"
+ },
+ "object_chest_shake": {
+  "file": "object_chest_shake.flac",
+  "seconds": 1.11,
+  "tags": [
+   "box",
+   "cardboard",
+   "case",
+   "chest",
+   "crate",
+   "jangle",
+   "shake",
+   "stones"
+  ],
+  "by": "anational",
+  "source": "https://freesound.org/people/anational/sounds/443959/",
+  "licence": "CC0 1.0"
+ },
+ "object_chop": {
+  "file": "object_chop.ogg",
+  "seconds": 0.24,
+  "tags": [
+   "chop",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_cloth_a": {
+  "file": "object_cloth_a.ogg",
+  "seconds": 0.66,
+  "tags": [
+   "cloth",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_cloth_b": {
+  "file": "object_cloth_b.ogg",
+  "seconds": 0.41,
+  "tags": [
+   "cloth",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_cloth_c": {
+  "file": "object_cloth_c.ogg",
+  "seconds": 0.48,
+  "tags": [
+   "cloth",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_cloth_d": {
+  "file": "object_cloth_d.ogg",
+  "seconds": 0.38,
+  "tags": [
+   "cloth",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_coin_drop": {
+  "file": "object_coin_drop.flac",
+  "seconds": 0.52,
+  "tags": [
+   "Clink",
+   "Coin",
+   "Drop"
+  ],
+  "by": "Valenspire",
+  "source": "https://freesound.org/people/Valenspire/sounds/699521/",
+  "licence": "CC0 1.0"
+ },
+ "object_coins": {
+  "file": "object_coins.flac",
+  "seconds": 3.95,
+  "tags": [
+   "change",
+   "clink",
+   "coin",
+   "coins",
+   "drop",
+   "dropping",
+   "fall",
+   "money",
+   "plunk"
+  ],
+  "by": "Flem0527",
+  "source": "https://freesound.org/people/Flem0527/sounds/629985/",
+  "licence": "CC0 1.0"
+ },
+ "object_creak_a": {
+  "file": "object_creak_a.ogg",
+  "seconds": 0.66,
+  "tags": [
+   "creak",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_creak_b": {
+  "file": "object_creak_b.ogg",
+  "seconds": 0.83,
+  "tags": [
+   "creak",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_creak_c": {
+  "file": "object_creak_c.ogg",
+  "seconds": 0.34,
+  "tags": [
+   "creak",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_door_close_a": {
+  "file": "object_door_close_a.ogg",
+  "seconds": 0.68,
+  "tags": [
+   "close",
+   "door",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_door_close_b": {
+  "file": "object_door_close_b.ogg",
+  "seconds": 0.61,
+  "tags": [
+   "close",
+   "door",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_door_close_c": {
+  "file": "object_door_close_c.ogg",
+  "seconds": 0.71,
+  "tags": [
+   "close",
+   "door",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_door_close_d": {
+  "file": "object_door_close_d.ogg",
+  "seconds": 0.6,
+  "tags": [
+   "close",
+   "door",
+   "foley"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_door_open_a": {
+  "file": "object_door_open_a.ogg",
+  "seconds": 0.92,
+  "tags": [
+   "door",
+   "foley",
+   "open"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_door_open_b": {
+  "file": "object_door_open_b.ogg",
+  "seconds": 1.41,
+  "tags": [
+   "door",
+   "foley",
+   "open"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_draw_knife_a": {
+  "file": "object_draw_knife_a.ogg",
+  "seconds": 0.4,
+  "tags": [
+   "draw",
+   "foley",
+   "knife"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_draw_knife_b": {
+  "file": "object_draw_knife_b.ogg",
+  "seconds": 0.45,
+  "tags": [
+   "draw",
+   "foley",
+   "knife"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_draw_knife_c": {
+  "file": "object_draw_knife_c.ogg",
+  "seconds": 0.48,
+  "tags": [
+   "draw",
+   "foley",
+   "knife"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_drop_leather": {
+  "file": "object_drop_leather.ogg",
+  "seconds": 0.41,
+  "tags": [
+   "drop",
+   "foley",
+   "leather"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_key_soft": {
+  "file": "object_key_soft.flac",
+  "seconds": 0.59,
+  "tags": [
+   "key",
+   "keyboard",
+   "keys",
+   "keystroke",
+   "mechanical",
+   "type",
+   "typing"
+  ],
+  "by": "bigmonmulgrew",
+  "source": "https://freesound.org/people/bigmonmulgrew/sounds/378083/",
+  "licence": "CC0 1.0"
+ },
+ "object_keyboard": {
+  "file": "object_keyboard.flac",
+  "seconds": 7.91,
+  "tags": [
+   "Keyboard",
+   "Keystroke",
+   "Type",
+   "Typewriter",
+   "Typing",
+   "logic-tech",
+   "mechanical"
+  ],
+  "by": "ThunderQuads",
+  "source": "https://freesound.org/people/ThunderQuads/sounds/467188/",
+  "licence": "CC0 1.0"
+ },
+ "object_keys": {
+  "file": "object_keys.flac",
+  "seconds": 5.83,
+  "tags": [
+   "chain",
+   "clang",
+   "key",
+   "keychain",
+   "rattle"
+  ],
+  "by": "vcspran",
+  "source": "https://freesound.org/people/vcspran/sounds/344585/",
+  "licence": "CC0 1.0"
+ },
+ "object_metal_latch": {
+  "file": "object_metal_latch.ogg",
+  "seconds": 0.26,
+  "tags": [
+   "foley",
+   "latch",
+   "metal"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/rpg-audio",
+  "licence": "CC0 1.0"
+ },
+ "object_paper": {
+  "file": "object_paper.flac",
+  "seconds": 12.98,
+  "tags": [
+   "paper",
+   "rustle",
+   "soft"
+  ],
+  "by": "Spaghetto87",
+  "source": "https://freesound.org/people/Spaghetto87/sounds/731482/",
+  "licence": "CC0 1.0"
+ },
+ "pro_charge_aura": {
+  "file": "pro_charge_aura.flac",
+  "seconds": 11.01,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "aura",
+   "sustain",
+   "wind",
+   "fade"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_charge_burst": {
+  "file": "pro_charge_burst.flac",
+  "seconds": 1.11,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "burst",
+   "release"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_charge_crackle": {
+  "file": "pro_charge_crackle.flac",
+  "seconds": 2.01,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "crackle",
+   "energy",
+   "build"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_charge_crackle_01": {
+  "file": "pro_charge_crackle_01.flac",
+  "seconds": 8.61,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "crackle",
+   "energy",
+   "aura",
+   "pulsing",
+   "sustain"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_charge_full": {
+  "file": "pro_charge_full.flac",
+  "seconds": 5.71,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "crackle",
+   "surge",
+   "burst",
+   "build",
+   "full"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_charge_riser": {
+  "file": "pro_charge_riser.flac",
+  "seconds": 2.71,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "riser",
+   "sweep",
+   "rising",
+   "tone"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_charge_roar": {
+  "file": "pro_charge_roar.flac",
+  "seconds": 2.91,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "roar",
+   "power",
+   "sustain"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_charge_rumble": {
+  "file": "pro_charge_rumble.flac",
+  "seconds": 3.21,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "rumble",
+   "pulsing",
+   "low"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_charge_rumble_02": {
+  "file": "pro_charge_rumble_02.flac",
+  "seconds": 1.61,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "rumble",
+   "low"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_charge_surge": {
+  "file": "pro_charge_surge.flac",
+  "seconds": 2.51,
+  "tags": [
+   "charge",
+   "charging",
+   "power",
+   "energy",
+   "combat",
+   "surge",
+   "power",
+   "bass",
+   "build"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_body": {
+  "file": "pro_combat_body.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "impact",
+   "body"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_body_02": {
+  "file": "pro_combat_body_02.flac",
+  "seconds": 0.27,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "impact",
+   "body"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_body_11": {
+  "file": "pro_combat_body_11.flac",
+  "seconds": 0.59,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "impact",
+   "body"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_body_14": {
+  "file": "pro_combat_body_14.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "impact",
+   "body"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_body_15": {
+  "file": "pro_combat_body_15.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "impact",
+   "body"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_body_16": {
+  "file": "pro_combat_body_16.flac",
+  "seconds": 0.45,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "impact",
+   "body"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_body_24": {
+  "file": "pro_combat_body_24.flac",
+  "seconds": 0.44,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "impact",
+   "body"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_body_28": {
+  "file": "pro_combat_body_28.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "impact",
+   "body"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_heavy": {
+  "file": "pro_combat_heavy.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "heavy",
+   "impact",
+   "body",
+   "thud"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_heavy_04": {
+  "file": "pro_combat_heavy_04.flac",
+  "seconds": 0.33,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "heavy",
+   "impact",
+   "body",
+   "thud"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_heavy_10": {
+  "file": "pro_combat_heavy_10.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "heavy",
+   "impact",
+   "body",
+   "thud"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_heavy_12": {
+  "file": "pro_combat_heavy_12.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "heavy",
+   "impact",
+   "body",
+   "thud"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_heavy_13": {
+  "file": "pro_combat_heavy_13.flac",
+  "seconds": 0.67,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "heavy",
+   "impact",
+   "body",
+   "thud"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_heavy_17": {
+  "file": "pro_combat_heavy_17.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "heavy",
+   "impact",
+   "body",
+   "thud"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_heavy_22": {
+  "file": "pro_combat_heavy_22.flac",
+  "seconds": 0.74,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "heavy",
+   "impact",
+   "body",
+   "thud"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_heavy_27": {
+  "file": "pro_combat_heavy_27.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "punch",
+   "heavy",
+   "impact",
+   "body",
+   "thud"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_sharp": {
+  "file": "pro_combat_sharp.flac",
+  "seconds": 0.76,
+  "tags": [
+   "combat",
+   "hit",
+   "sharp",
+   "crack",
+   "smack",
+   "impact"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_sharp_06": {
+  "file": "pro_combat_sharp_06.flac",
+  "seconds": 0.33,
+  "tags": [
+   "combat",
+   "hit",
+   "sharp",
+   "crack",
+   "smack",
+   "impact"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_sharp_23": {
+  "file": "pro_combat_sharp_23.flac",
+  "seconds": 0.23,
+  "tags": [
+   "combat",
+   "hit",
+   "sharp",
+   "crack",
+   "smack",
+   "impact"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_snap": {
+  "file": "pro_combat_snap.flac",
+  "seconds": 0.14,
+  "tags": [
+   "combat",
+   "hit",
+   "snap",
+   "crack",
+   "short"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_snap_18": {
+  "file": "pro_combat_snap_18.flac",
+  "seconds": 0.14,
+  "tags": [
+   "combat",
+   "hit",
+   "snap",
+   "crack",
+   "short"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_combat_snap_19": {
+  "file": "pro_combat_snap_19.flac",
+  "seconds": 0.14,
+  "tags": [
+   "combat",
+   "hit",
+   "snap",
+   "crack",
+   "short"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_explosion_long": {
+  "file": "pro_explosion_long.flac",
+  "seconds": 6.45,
+  "tags": [
+   "impact",
+   "bass",
+   "heavy",
+   "combat",
+   "explosion",
+   "long",
+   "roar",
+   "tail",
+   "boom"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_impact_big": {
+  "file": "pro_impact_big.flac",
+  "seconds": 0.98,
+  "tags": [
+   "impact",
+   "bass",
+   "heavy",
+   "combat",
+   "big",
+   "explosion",
+   "boom",
+   "hit"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_impact_body": {
+  "file": "pro_impact_body.flac",
+  "seconds": 0.81,
+  "tags": [
+   "impact",
+   "bass",
+   "heavy",
+   "combat",
+   "body",
+   "explosion",
+   "boom"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_impact_roll": {
+  "file": "pro_impact_roll.flac",
+  "seconds": 1.25,
+  "tags": [
+   "impact",
+   "bass",
+   "heavy",
+   "combat",
+   "roll",
+   "build",
+   "rumble",
+   "explosion"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_impact_stab": {
+  "file": "pro_impact_stab.flac",
+  "seconds": 0.16,
+  "tags": [
+   "impact",
+   "bass",
+   "heavy",
+   "combat",
+   "stab",
+   "short",
+   "hit"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_impact_stab_02": {
+  "file": "pro_impact_stab_02.flac",
+  "seconds": 0.14,
+  "tags": [
+   "impact",
+   "bass",
+   "heavy",
+   "combat",
+   "stab",
+   "short",
+   "hit"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_impact_stab_03": {
+  "file": "pro_impact_stab_03.flac",
+  "seconds": 0.1,
+  "tags": [
+   "impact",
+   "bass",
+   "heavy",
+   "combat",
+   "stab",
+   "short",
+   "hit"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_impact_stab_04": {
+  "file": "pro_impact_stab_04.flac",
+  "seconds": 0.14,
+  "tags": [
+   "impact",
+   "bass",
+   "heavy",
+   "combat",
+   "stab",
+   "short",
+   "double",
+   "hit"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "pro_impact_tail": {
+  "file": "pro_impact_tail.flac",
+  "seconds": 0.87,
+  "tags": [
+   "impact",
+   "bass",
+   "heavy",
+   "combat",
+   "tail",
+   "rumble",
+   "decay"
+  ],
+  "by": "SFX Designer",
+  "source": "",
+  "licence": "MIT (SFX Designer)"
+ },
+ "smoke_bomb": {
+  "file": "smoke_bomb.flac",
+  "seconds": 1.38,
+  "tags": [
+   "blast",
+   "bomb",
+   "detonation",
+   "explosion",
+   "explosives",
+   "poof",
+   "puff",
+   "smoke",
+   "soft"
+  ],
+  "by": "vckhaze",
+  "source": "https://freesound.org/people/vckhaze/sounds/332602/",
+  "licence": "CC0 1.0"
+ },
+ "smoke_poof": {
+  "file": "smoke_poof.flac",
+  "seconds": 0.92,
+  "tags": [
+   "Change",
+   "Cloud",
+   "Disappear",
+   "Dull",
+   "Fluffy",
+   "Magician",
+   "Muffled",
+   "Pillow",
+   "Poof",
+   "Puff"
+  ],
+  "by": "Planman",
+  "source": "https://freesound.org/people/Planman/sounds/208111/",
+  "licence": "CC0 1.0"
+ },
+ "smoke_puff": {
+  "file": "smoke_puff.flac",
+  "seconds": 0.5,
+  "tags": [
+   "Disappear",
+   "Gas",
+   "Poof",
+   "Poof-Into-Smoke",
+   "Smoke",
+   "air",
+   "cloud",
+   "clouds",
+   "crush",
+   "design"
+  ],
+  "by": "qubodup",
+  "source": "https://freesound.org/people/qubodup/sounds/714257/",
+  "licence": "CC0 1.0"
+ },
+ "smoke_steam_valve": {
+  "file": "smoke_steam_valve.flac",
+  "seconds": 7.03,
+  "tags": [
+   "S9-samsung-phone",
+   "boiler",
+   "field-recording",
+   "safety-valve",
+   "steam",
+   "stereo"
+  ],
+  "by": "Engineer_815",
+  "source": "https://freesound.org/people/Engineer_815/sounds/493558/",
+  "licence": "CC0 1.0"
+ },
+ "step_carpet_a": {
+  "file": "step_carpet_a.ogg",
+  "seconds": 0.14,
+  "tags": [
+   "carpet",
+   "footstep",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_carpet_b": {
+  "file": "step_carpet_b.ogg",
+  "seconds": 0.14,
+  "tags": [
+   "carpet",
+   "footstep",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_carpet_c": {
+  "file": "step_carpet_c.ogg",
+  "seconds": 0.14,
+  "tags": [
+   "carpet",
+   "footstep",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_carpet_d": {
+  "file": "step_carpet_d.ogg",
+  "seconds": 0.14,
+  "tags": [
+   "carpet",
+   "footstep",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_concrete_a": {
+  "file": "step_concrete_a.ogg",
+  "seconds": 0.11,
+  "tags": [
+   "concrete",
+   "footstep",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_concrete_b": {
+  "file": "step_concrete_b.ogg",
+  "seconds": 0.11,
+  "tags": [
+   "concrete",
+   "footstep",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_concrete_c": {
+  "file": "step_concrete_c.ogg",
+  "seconds": 0.11,
+  "tags": [
+   "concrete",
+   "footstep",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_concrete_d": {
+  "file": "step_concrete_d.ogg",
+  "seconds": 0.11,
+  "tags": [
+   "concrete",
+   "footstep",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_grass_a": {
+  "file": "step_grass_a.ogg",
+  "seconds": 0.78,
+  "tags": [
+   "footstep",
+   "grass",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_grass_b": {
+  "file": "step_grass_b.ogg",
+  "seconds": 0.67,
+  "tags": [
+   "footstep",
+   "grass",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_grass_c": {
+  "file": "step_grass_c.ogg",
+  "seconds": 0.69,
+  "tags": [
+   "footstep",
+   "grass",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_grass_d": {
+  "file": "step_grass_d.ogg",
+  "seconds": 0.67,
+  "tags": [
+   "footstep",
+   "grass",
+   "impact"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_snow_a": {
+  "file": "step_snow_a.ogg",
+  "seconds": 0.37,
+  "tags": [
+   "footstep",
+   "impact",
+   "snow"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_snow_b": {
+  "file": "step_snow_b.ogg",
+  "seconds": 0.37,
+  "tags": [
+   "footstep",
+   "impact",
+   "snow"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_snow_c": {
+  "file": "step_snow_c.ogg",
+  "seconds": 0.37,
+  "tags": [
+   "footstep",
+   "impact",
+   "snow"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "step_snow_d": {
+  "file": "step_snow_d.ogg",
+  "seconds": 0.37,
+  "tags": [
+   "footstep",
+   "impact",
+   "snow"
+  ],
+  "by": "Kenney",
+  "source": "https://kenney.nl/assets/impact-sounds",
+  "licence": "CC0 1.0"
+ },
+ "sword_blades_grinding": {
+  "file": "sword_blades_grinding.flac",
+  "seconds": 11.22,
+  "tags": [
+   "battle",
+   "blade",
+   "clash",
+   "dagger",
+   "katana",
+   "knife",
+   "metal",
+   "ninja",
+   "samurai",
+   "scabbard"
+  ],
+  "by": "Hano_van_Dalen",
+  "source": "https://freesound.org/people/Hano_van_Dalen/sounds/767323/",
+  "licence": "CC0 1.0"
+ },
+ "sword_clash_a": {
+  "file": "sword_clash_a.flac",
+  "seconds": 1.6,
+  "tags": [
+   "Ipod",
+   "clang",
+   "clanging",
+   "clank",
+   "clash",
+   "clashing",
+   "ding",
+   "hit",
+   "iPod",
+   "impact"
+  ],
+  "by": "JohnBuhr",
+  "source": "https://freesound.org/people/JohnBuhr/sounds/326862/",
+  "licence": "CC0 1.0"
+ },
+ "sword_clash_b": {
+  "file": "sword_clash_b.flac",
+  "seconds": 1.18,
+  "tags": [
+   "Ipod",
+   "clang",
+   "clanging",
+   "clank",
+   "clash",
+   "clashing",
+   "ding",
+   "hit",
+   "iPod",
+   "impact"
+  ],
+  "by": "JohnBuhr",
+  "source": "https://freesound.org/people/JohnBuhr/sounds/326795/",
+  "licence": "CC0 1.0"
+ },
+ "sword_clash_c": {
+  "file": "sword_clash_c.flac",
+  "seconds": 1.31,
+  "tags": [
+   "Ipod",
+   "clang",
+   "clanging",
+   "clank",
+   "clash",
+   "clashing",
+   "ding",
+   "hit",
+   "iPod",
+   "impact"
+  ],
+  "by": "JohnBuhr",
+  "source": "https://freesound.org/people/JohnBuhr/sounds/326787/",
+  "licence": "CC0 1.0"
+ },
+ "sword_clash_slide": {
+  "file": "sword_clash_slide.flac",
+  "seconds": 2.15,
+  "tags": [
+   "Clash",
+   "Hit",
+   "Knight",
+   "Medieval",
+   "Swing",
+   "Sword",
+   "Ting",
+   "Weapon"
+  ],
+  "by": "Christopherderp",
+  "source": "https://freesound.org/people/Christopherderp/sounds/342395/",
+  "licence": "CC0 1.0"
+ },
+ "sword_double_swing": {
+  "file": "sword_double_swing.flac",
+  "seconds": 3.13,
+  "tags": [
+   "Action",
+   "Sword",
+   "Weapon"
+  ],
+  "by": "julianmateo_",
+  "source": "https://freesound.org/people/julianmateo_/sounds/522700/",
+  "licence": "CC0 1.0"
+ },
+ "sword_draw_a": {
+  "file": "sword_draw_a.flac",
+  "seconds": 4.16,
+  "tags": [
+   "blade",
+   "draw",
+   "knife",
+   "metal",
+   "sheath",
+   "shing",
+   "sword",
+   "unsheath",
+   "weapon"
+  ],
+  "by": "2create",
+  "source": "https://freesound.org/people/2create/sounds/668607/",
+  "licence": "CC0 1.0"
+ },
+ "sword_draw_b": {
+  "file": "sword_draw_b.flac",
+  "seconds": 1.69,
+  "tags": [
+   "Battle",
+   "Draw",
+   "Medieval",
+   "Sword",
+   "Swords"
+  ],
+  "by": "fielastro",
+  "source": "https://freesound.org/people/fielastro/sounds/423935/",
+  "licence": "CC0 1.0"
+ },
+ "sword_draw_c": {
+  "file": "sword_draw_c.flac",
+  "seconds": 3.17,
+  "tags": [
+   "action",
+   "battle",
+   "blade",
+   "combat",
+   "dagger",
+   "draw",
+   "drawing",
+   "drawing-metal",
+   "foley",
+   "fooley"
+  ],
+  "by": "xkeril",
+  "source": "https://freesound.org/people/xkeril/sounds/666580/",
+  "licence": "CC0 1.0"
+ },
+ "sword_friction": {
+  "file": "sword_friction.flac",
+  "seconds": 1.32,
+  "tags": [
+   "blade",
+   "friction",
+   "metal",
+   "metallic",
+   "slide"
+  ],
+  "by": "lesaucisson",
+  "source": "https://freesound.org/people/lesaucisson/sounds/585245/",
+  "licence": "CC0 1.0"
+ },
+ "sword_hilt_clang": {
+  "file": "sword_hilt_clang.flac",
+  "seconds": 0.53,
+  "tags": [
+   "Sword",
+   "fight",
+   "impact",
+   "katana",
+   "ninja",
+   "samurai"
+  ],
+  "by": "ethanchase7744",
+  "source": "https://freesound.org/people/ethanchase7744/sounds/439540/",
+  "licence": "CC0 1.0"
+ },
+ "sword_hits_low": {
+  "file": "sword_hits_low.flac",
+  "seconds": 7.51,
+  "tags": [
+   "axe",
+   "battle",
+   "blade",
+   "clang",
+   "dagger",
+   "fantasy",
+   "foley",
+   "game",
+   "hit",
+   "impact"
+  ],
+  "by": "xkeril",
+  "source": "https://freesound.org/people/xkeril/sounds/815763/",
+  "licence": "CC0 1.0"
+ },
+ "sword_katana_draw": {
+  "file": "sword_katana_draw.flac",
+  "seconds": 15.99,
+  "tags": [
+   "battle",
+   "blade",
+   "draw",
+   "equip",
+   "katana",
+   "metal",
+   "ninja",
+   "removal",
+   "samurai",
+   "scabbard"
+  ],
+  "by": "Hano_van_Dalen",
+  "source": "https://freesound.org/people/Hano_van_Dalen/sounds/767322/",
+  "licence": "CC0 1.0"
+ },
+ "sword_katana_unsheathed": {
+  "file": "sword_katana_unsheathed.flac",
+  "seconds": 4.5,
+  "tags": [
+   "OWI",
+   "blade",
+   "glide",
+   "knife",
+   "knight",
+   "martialarts",
+   "medieval",
+   "metal",
+   "samurai",
+   "sword"
+  ],
+  "by": "Soup_UnderScore",
+  "source": "https://freesound.org/people/Soup_UnderScore/sounds/708027/",
+  "licence": "CC0 1.0"
+ },
+ "sword_knife_slash": {
+  "file": "sword_knife_slash.flac",
+  "seconds": 1.39,
+  "tags": [
+   "knife",
+   "slash",
+   "sword"
+  ],
+  "by": "lmbubec",
+  "source": "https://freesound.org/people/lmbubec/sounds/118797/",
+  "licence": "CC0 1.0"
+ },
+ "sword_samurai_slash": {
+  "file": "sword_samurai_slash.flac",
+  "seconds": 3.43,
+  "tags": [
+   "fight",
+   "gore",
+   "hit",
+   "katana",
+   "knife",
+   "samurai",
+   "slash",
+   "stab",
+   "sword",
+   "zuba"
+  ],
+  "by": "nekoninja",
+  "source": "https://freesound.org/people/nekoninja/sounds/512785/",
+  "licence": "CC0 1.0"
+ },
+ "sword_scrape": {
+  "file": "sword_scrape.flac",
+  "seconds": 1.23,
+  "tags": [
+   "grinding",
+   "mechanical",
+   "metal",
+   "resonating",
+   "resonator",
+   "scrape",
+   "scraping",
+   "scratching",
+   "screeching",
+   "squeaking"
+  ],
+  "by": "magnuswaker",
+  "source": "https://freesound.org/people/magnuswaker/sounds/530075/",
+  "licence": "CC0 1.0"
+ },
+ "sword_sheath": {
+  "file": "sword_sheath.flac",
+  "seconds": 0.63,
+  "tags": [
+   "blade",
+   "combat",
+   "draw",
+   "knife",
+   "metal",
+   "ring",
+   "scabbard",
+   "scrape",
+   "sheath",
+   "shing"
+  ],
+  "by": "Qat",
+  "source": "https://freesound.org/people/Qat/sounds/107590/",
+  "licence": "CC0 1.0"
+ },
+ "sword_slash_short": {
+  "file": "sword_slash_short.flac",
+  "seconds": 0.65,
+  "tags": [
+   "battle",
+   "fight",
+   "gore",
+   "hit",
+   "katana",
+   "samurai",
+   "slash",
+   "sword"
+  ],
+  "by": "nekoninja",
+  "source": "https://freesound.org/people/nekoninja/sounds/370204/",
+  "licence": "CC0 1.0"
+ },
+ "sword_swing_connect": {
+  "file": "sword_swing_connect.flac",
+  "seconds": 3.16,
+  "tags": [
+   "cut",
+   "fight",
+   "kill",
+   "knife",
+   "slash",
+   "sword"
+  ],
+  "by": "GrayEpic",
+  "source": "https://freesound.org/people/GrayEpic/sounds/782966/",
+  "licence": "CC0 1.0"
+ },
+ "sword_unsheathe_quick": {
+  "file": "sword_unsheathe_quick.flac",
+  "seconds": 1.0,
+  "tags": [
+   "Battle",
+   "Blade",
+   "Draw",
+   "Fantasy",
+   "Sword"
+  ],
+  "by": "SecureSubset",
+  "source": "https://freesound.org/people/SecureSubset/sounds/788532/",
+  "licence": "CC0 1.0"
+ },
+ "sword_unsheathed": {
+  "file": "sword_unsheathed.ogg",
+  "seconds": 3.0,
+  "tags": [
+   "blade",
+   "chink",
+   "clang",
+   "clank",
+   "clink",
+   "combat",
+   "draw",
+   "fight",
+   "hit",
+   "katana"
+  ],
+  "by": "deleted_user_2906614",
+  "source": "https://freesound.org/people/deleted_user_2906614/sounds/320521/",
+  "licence": "CC0 1.0"
+ },
+ "thunder_clap_and_rumble": {
+  "file": "thunder_clap_and_rumble.flac",
+  "seconds": 13.49,
+  "tags": [
+   "lightning",
+   "rumble",
+   "storm",
+   "strike",
+   "thunder",
+   "thunder-clap",
+   "thunderclap",
+   "thunderstorm"
+  ],
+  "by": "Kinoton",
+  "source": "https://freesound.org/people/Kinoton/sounds/760212/",
+  "licence": "CC0 1.0"
+ },
+ "water_flutter": {
+  "file": "water_flutter.flac",
+  "seconds": 4.13,
+  "tags": [
+   "fast",
+   "fish",
+   "flutter",
+   "quick",
+   "splash",
+   "water"
+  ],
+  "by": "adviseme333",
+  "source": "https://freesound.org/people/adviseme333/sounds/679400/",
+  "licence": "CC0 1.0"
+ },
+ "water_ice_drop": {
+  "file": "water_ice_drop.flac",
+  "seconds": 5.0,
+  "tags": [
+   "chunk",
+   "drop",
+   "ice",
+   "splash",
+   "water"
+  ],
+  "by": "jakubp.jp",
+  "source": "https://freesound.org/people/jakubp.jp/sounds/560886/",
+  "licence": "CC0 1.0"
+ },
+ "water_jet": {
+  "file": "water_jet.flac",
+  "seconds": 9.38,
+  "tags": [
+   "bubbles",
+   "co2",
+   "drink",
+   "fizzy",
+   "jet",
+   "noise",
+   "pressure",
+   "saturator",
+   "stream",
+   "syfon"
+  ],
+  "by": "unfa",
+  "source": "https://freesound.org/people/unfa/sounds/532492/",
+  "licence": "CC0 1.0"
+ },
+ "water_paddle": {
+  "file": "water_paddle.flac",
+  "seconds": 1.62,
+  "tags": [
+   "boat",
+   "field-recording",
+   "lake",
+   "paddle",
+   "river",
+   "splash",
+   "water",
+   "zoomh4"
+  ],
+  "by": "EpicWizard",
+  "source": "https://freesound.org/people/EpicWizard/sounds/316590/",
+  "licence": "CC0 1.0"
+ },
+ "water_splash": {
+  "file": "water_splash.flac",
+  "seconds": 2.0,
+  "tags": [
+   "Splash",
+   "Water",
+   "Wet"
+  ],
+  "by": "Sheyvan",
+  "source": "https://freesound.org/people/Sheyvan/sounds/469608/",
+  "licence": "CC0 1.0"
+ },
+ "water_splash_big": {
+  "file": "water_splash_big.flac",
+  "seconds": 2.0,
+  "tags": [
+   "big",
+   "splash",
+   "water",
+   "wet"
+  ],
+  "by": "SieuAmThanh",
+  "source": "https://freesound.org/people/SieuAmThanh/sounds/676380/",
+  "licence": "CC0 1.0"
+ },
+ "water_swish": {
+  "file": "water_swish.flac",
+  "seconds": 1.45,
+  "tags": [
+   "splash",
+   "splosh",
+   "swash",
+   "swish",
+   "water"
+  ],
+  "by": "miacx",
+  "source": "https://freesound.org/people/miacx/sounds/611289/",
+  "licence": "CC0 1.0"
+ },
+ "water_waterfall": {
+  "file": "water_waterfall.flac",
+  "seconds": 10.07,
+  "tags": [
+   "Falls",
+   "Niagara",
+   "Waterfall"
+  ],
+  "by": "DarkShroom",
+  "source": "https://freesound.org/people/DarkShroom/sounds/578073/",
+  "licence": "CC0 1.0"
+ },
+ "water_waves_on_rocks": {
+  "file": "water_waves_on_rocks.flac",
+  "seconds": 10.01,
+  "tags": [
+   "rocks",
+   "water",
+   "waves"
+  ],
+  "by": "chaz.austin",
+  "source": "https://freesound.org/people/chaz.austin/sounds/587227/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_combat_set": {
+  "file": "whoosh_combat_set.flac",
+  "seconds": 7.2,
+  "tags": [
+   "Whoosh",
+   "cable",
+   "combat",
+   "dagger",
+   "rope",
+   "sword",
+   "whoosh"
+  ],
+  "by": "EminYILDIRIM",
+  "source": "https://freesound.org/people/EminYILDIRIM/sounds/535359/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_epic_sword": {
+  "file": "whoosh_epic_sword.flac",
+  "seconds": 4.43,
+  "tags": [
+   "cinematic",
+   "swhoosh",
+   "trailer",
+   "transition",
+   "whoosh"
+  ],
+  "by": "EpicSoundEffects",
+  "source": "https://freesound.org/people/EpicSoundEffects/sounds/475893/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_fireball_short": {
+  "file": "whoosh_fireball_short.flac",
+  "seconds": 1.19,
+  "tags": [
+   "fire",
+   "sfx",
+   "woosh"
+  ],
+  "by": "wjl",
+  "source": "https://freesound.org/people/wjl/sounds/267887/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_light": {
+  "file": "whoosh_light.flac",
+  "seconds": 0.73,
+  "tags": [
+   "beat",
+   "fighting",
+   "fx",
+   "light",
+   "punch",
+   "stick",
+   "sticks",
+   "swash",
+   "swing",
+   "swoosh"
+  ],
+  "by": "bolkmar",
+  "source": "https://freesound.org/people/bolkmar/sounds/475132/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_long_air": {
+  "file": "whoosh_long_air.flac",
+  "seconds": 11.93,
+  "tags": [
+   "air",
+   "long",
+   "soft",
+   "swish",
+   "swoosh",
+   "swosh",
+   "transition",
+   "whoosh",
+   "woosh"
+  ],
+  "by": "Alex_hears_things",
+  "source": "https://freesound.org/people/Alex_hears_things/sounds/521041/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_medium": {
+  "file": "whoosh_medium.flac",
+  "seconds": 2.68,
+  "tags": [
+   "air",
+   "fast",
+   "fly-by",
+   "gust",
+   "pass-by",
+   "swish",
+   "swoosh",
+   "whoosh",
+   "wind"
+  ],
+  "by": "DJT4NN3R",
+  "source": "https://freesound.org/people/DJT4NN3R/sounds/449994/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_short": {
+  "file": "whoosh_short.flac",
+  "seconds": 0.99,
+  "tags": [
+   "air",
+   "swing",
+   "swoosh",
+   "sword",
+   "whizzing",
+   "whoosh"
+  ],
+  "by": "velcronator",
+  "source": "https://freesound.org/people/velcronator/sounds/733890/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_slow": {
+  "file": "whoosh_slow.flac",
+  "seconds": 0.88,
+  "tags": [
+   "beat",
+   "fighting",
+   "fx",
+   "punch",
+   "slow",
+   "stick",
+   "sticks",
+   "swash",
+   "swing",
+   "swoosh"
+  ],
+  "by": "bolkmar",
+  "source": "https://freesound.org/people/bolkmar/sounds/475133/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_soft": {
+  "file": "whoosh_soft.flac",
+  "seconds": 1.83,
+  "tags": [
+   "katana",
+   "slash",
+   "swing",
+   "swoosh",
+   "sword"
+  ],
+  "by": "PorkMuncher",
+  "source": "https://freesound.org/people/PorkMuncher/sounds/263595/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_staff_low_a": {
+  "file": "whoosh_staff_low_a.flac",
+  "seconds": 0.29,
+  "tags": [
+   "air",
+   "attack",
+   "bamboo",
+   "fwoosh",
+   "staff",
+   "stick",
+   "swing",
+   "swish",
+   "swoosh",
+   "weapon"
+  ],
+  "by": "Nightflame",
+  "source": "https://freesound.org/people/Nightflame/sounds/422495/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_staff_low_b": {
+  "file": "whoosh_staff_low_b.flac",
+  "seconds": 0.3,
+  "tags": [
+   "air",
+   "attack",
+   "bamboo",
+   "fwoosh",
+   "staff",
+   "stick",
+   "swing",
+   "swish",
+   "swoosh",
+   "weapon"
+  ],
+  "by": "Nightflame",
+  "source": "https://freesound.org/people/Nightflame/sounds/422499/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_stick": {
+  "file": "whoosh_stick.flac",
+  "seconds": 0.71,
+  "tags": [
+   "Boomy",
+   "Design",
+   "Fight",
+   "Foley",
+   "Heavy",
+   "Knife",
+   "Light",
+   "Punch",
+   "Real",
+   "Recording"
+  ],
+  "by": "Joao_Janz",
+  "source": "https://freesound.org/people/Joao_Janz/sounds/485277/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_stick_set": {
+  "file": "whoosh_stick_set.flac",
+  "seconds": 3.57,
+  "tags": [
+   "Swooshes",
+   "small",
+   "stick",
+   "swing",
+   "swish",
+   "variations",
+   "weapon",
+   "woosh"
+  ],
+  "by": "Oldome",
+  "source": "https://freesound.org/people/Oldome/sounds/855286/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_swish_single": {
+  "file": "whoosh_swish_single.flac",
+  "seconds": 0.21,
+  "tags": [
+   "swish",
+   "swoosh",
+   "whoosh"
+  ],
+  "by": "deleted_user_6479820",
+  "source": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_swish_strong": {
+  "file": "whoosh_swish_strong.flac",
+  "seconds": 1.27,
+  "tags": [
+   "air",
+   "editing",
+   "foley",
+   "luft",
+   "sound",
+   "swish",
+   "swoosh",
+   "transition",
+   "video",
+   "wisch"
+  ],
+  "by": "videofueralle",
+  "source": "https://freesound.org/people/videofueralle/sounds/614169/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_thin": {
+  "file": "whoosh_thin.flac",
+  "seconds": 0.5,
+  "tags": [
+   "Airy",
+   "Fast",
+   "Flying",
+   "Gust",
+   "Movement",
+   "Quick",
+   "Rush",
+   "Rushing",
+   "Speed",
+   "Sweep"
+  ],
+  "by": "Sadiquecat",
+  "source": "https://freesound.org/people/Sadiquecat/sounds/742903/",
+  "licence": "CC0 1.0"
+ },
+ "whoosh_wind_gust": {
+  "file": "whoosh_wind_gust.flac",
+  "seconds": 3.82,
+  "tags": [
+   "gust",
+   "wind",
+   "windgust"
+  ],
+  "by": "phuonglamb",
+  "source": "https://freesound.org/people/phuonglamb/sounds/738085/",
+  "licence": "CC0 1.0"
+ },
+ "wood_hit_in_hall": {
+  "file": "wood_hit_in_hall.flac",
+  "seconds": 2.93,
+  "tags": [
+   "church",
+   "falling",
+   "hall",
+   "hit",
+   "plank",
+   "smash",
+   "wood",
+   "wooden"
+  ],
+  "by": "RutgerMuller",
+  "source": "https://freesound.org/people/RutgerMuller/sounds/103997/",
+  "licence": "CC0 1.0"
+ }
+}

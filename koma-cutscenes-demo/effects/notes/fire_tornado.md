@@ -1,0 +1,18 @@
+# fire_tornado
+
+The original numbers of the whole effect. The file here has the same size and speed, only its Brightness is lower.
+
+Original name in the notes: `VFXAssets/FreUlt`. How to read the lines and how to resize: `../NOTES.md`.
+
+- **ParticleEmitter** @Base — tex `81080803470792` (4x4 OneShot) · VelPerp · LE 0.25 Br 10 · life 0.2..0.5 · Rate 100 · speed 222..250 · spread 5,5 · drag 2 · size 0:6.78, 0.568:22.409±20.247, 1:58.011±22.023 · transp 0 · color #ff4415 · rot -360..360 · rotSpeed -200 · Z 2 · Locked
+- **ParticleEmitter** @Base — tex `111445438504982` (4x4 OneShot) · VelPerp · LE 0.25 Br 10 · life 0.2..0.5 · Rate 100 · speed 222..275 · spread 5,5 · drag 2 · size 0:2.623±5.236, 0.596:20.109±20.247, 1:43.42±22.023 · transp 0 · color #ff4415 · rot -360..360 · rotSpeed -200 · Z 2 · Locked
+- **ParticleEmitter** @Base — tex `14813990057` (4x4 OneShot) · VelPerp · LE 0.25 Br 10 · life 0.2..0.5 · Rate 100 · speed 222..275 · spread 5,5 · drag 2 · size 0:2.623±5.236, 0.596:20.109±20.247, 1:43.42±22.023 · transp 0 · color #ff3737 · rot -360..360 · rotSpeed -200 · Z 2 · Locked
+- **ParticleEmitter** @Attachment — tex `81080803470792` (4x4 OneShot) · VelPerp · LE 0.2 Br 10 · life 0.2 · Rate 50 · speed 25 · spread 5,5 · drag 2 · size 0:6.78, 0.568:22.409±20.247, 1:58.011±22.023 · transp 0 · color #ff4415 · rot -360..360 · rotSpeed -200 · Z 1 · Locked · TimeScale 0.8
+- **ParticleEmitter** @Attachment — tex `111445438504982` (4x4 OneShot) · VelPerp · LE 0.2 Br 25 · life 0.2 · Rate 50 · speed 25 · spread 5,5 · drag 2 · size 0:2.623±5.236, 0.596:20.109±20.247, 1:43.42±22.023 · transp 0 · color #ff4415 · rot -360..360 · rotSpeed -200 · Z 1 · Locked · TimeScale 0.8
+- **ParticleEmitter** @Attachment — tex `14813990057` (4x4 OneShot) · VelPerp · LE 0.2 Br 25 · life 0.2 · Rate 50 · speed 25 · spread 5,5 · drag 2 · size 0:2.623±5.236, 0.596:20.109±20.247, 1:43.42±22.023 · transp 0 · color #ff3737 · rot -360..360 · rotSpeed -200 · Z 1 · Locked · TimeScale 0.8
+- **ParticleEmitter** @Attachment — tex `16850826487` (4x4 OneShot) · VelPerp · LE 0.2 Br 25 · life 0.3 · Rate 50 · speed 25 · spread 5,5 · drag 2 · size 0:2.623±5.236, 0.596:20.109±20.247, 1:43.42±22.023 · transp 0:0, 0.557:0.394, 1:1 · color #ff4415 · rot -360..360 · Z 1 · Locked · TimeScale 0.8
+- **ParticleEmitter** @Attachment — tex `11749129449` (4x4 OneShot) · VelPerp · LE 1 Br 25 · life 0.2 · Rate 25 · speed 0.5 · drag 2 · size 50 > 69.996±12.504 · transp 0:1, 0.244:0.275, 1:1 · color #ff4415 · rot -360..360 · Z 1 · Locked · TimeScale 0.8
+- **ParticleEmitter** @FreUlt(Part 5,5,5) — tex `16843373901` (4x4 OneShot) · Facing · LE -1 Br 10 · life 0.2..0.5 · Rate 15 · speed 150..300 · spread 15,15 · drag 4 · acc 0,25,0 · size 0:2.623±5.236, 0.499:6.75±13.489, 1:7.887±15.765 · transp 0 · color #ff7530 > #ff4010 · rot -360..360 · Z 1 · Locked
+- **ParticleEmitter** @FreUlt(Part 5,5,5) — tex `16859930558` (4x4 OneShot) · Facing · LE -1 Br 10 · life 0.2..0.5 · Rate 15 · speed 150..300 · spread 15,15 · drag 4 · acc 0,25,0 · size 0:2.623±5.236, 0.499:6.75±13.489, 1:7.887±15.765 · transp 0 · color #ff7530 > #ff4010 · rot -360..360 · Z 1 · Locked
+- **ParticleEmitter** @FreUlt(Part 5,5,5) — tex `16845320132` (4x4 OneShot) · Facing · LE -1 Br 10 · life 0.2..0.5 · Rate 15 · speed 150..300 · spread 15,15 · drag 4 · acc 0,25,0 · size 0:2.623±5.236, 0.499:6.75±13.489, 1:7.887±15.765 · transp 0 · color #ff7530 > #ff4010 · rot -360..360 · Z 1 · Locked
+- **ParticleEmitter** @FreUlt(Part 5,5,5) — tex `12683695494` (8x8 OneShot) · Facing · LE 0.5 Br 5 · life 0.2..0.5 · Rate 125 · speed 150..300 · spread 30,30 · drag 4 · acc 0,25,0 · size 25 · transp 0 · color #ff4208 > #ff3300 · rot -360..360 · Z -1 · Locked

@@ -1,0 +1,12 @@
+# light_needle
+
+The original numbers of the whole effect. The file here has the same size and speed, only its Brightness is lower.
+
+Original name in the notes: `FullMoveAssets/Particles/Changli/SlashTipT`. How to read the lines and how to resize: `../NOTES.md`.
+
+- **shard** @Attachment — tex `15413764911` (4x4 OneShot) · VelPar · LE 1 Br 15 · life 0.5 · EmitCount 1 · speed 22.491 · drag 8 · size 0:0, 0.1:6.476, 0.2:8.606, 0.3:10.011, 0.4:11.034, 0.5:11.808, 0.6:12.4, 0.7:12.848, 0.8:13.175, 0.9:13.393, 1:13.495, 1:13.495 · transp 0 · color #ff4e4e · rot -90 · Z 0.2 · squash 2
+- **shard** @Attachment — tex `15413764911` (4x4 OneShot) · VelPar · LE 0 Br 15 · life 0.5 · EmitCount 1 · speed 24.99 · drag 8 · size 0:0, 0.1:7.196, 0.2:9.562, 0.3:11.123, 0.4:12.26, 0.5:13.12, 0.6:13.777, 0.7:14.275, 0.8:14.639, 0.9:14.881, 1:14.994, 1:14.994 · transp 0 · color #ff3c3c · rot -90 · Z 0.2 · squash 2
+- **Impact** @Attachment — tex `14953951877` (8x8 OneShot) · VelPar · LE 1 Br 15 · life 0.25 · EmitCount 1 · speed 0 · drag 8 · size 0:0, 0.1:2.62, 0.2:3.482, 0.3:4.05, 0.4:4.464, 0.5:4.777, 0.6:5.017, 0.7:5.198, 0.8:5.331, 0.9:5.419, 1:5.46, 1:5.46 · transp 0 · color #ff5555 · rot -90 · Z 2.6 · squash 0 > 5 · Disc/Volume/Outward partial 0 · Locked
+- **Impact** @Attachment — tex `16927006068` (4x4 OneShot) · VelPar · LE 1 Br 10 · life 0.25 · EmitCount 1 · speed 0 · drag 8 · size 0:0, 0.1:4.422, 0.2:5.876, 0.3:6.835, 0.4:7.534, 0.5:8.062, 0.6:8.466, 0.7:8.772, 0.8:8.996, 0.9:9.145, 1:9.214, 1:9.214 · transp 0 · color #ff2929 · rot -90 · Z 2.6 · squash 3 · Disc/Volume/Outward partial 0 · Locked
+- **FLAME SHARDS** @SlashTipT(Part 1.4,7,1.4) — tex `15413764911` (4x4 OneShot) · VelPar · LE 0 Br 8 · life 0.3..0.8 · EmitCount 10 · speed -100..100 · spread 15,15 · drag 8 · size 0:0±0.8, 0.1:3.455±0.8, 0.2:4.592±0.8, 0.3:5.341±0.8, 0.4:5.887±0.8, 0.5:6.3±0.8, 0.6:6.616±0.8, 0.7:6.855±0.8, 0.8:7.029±0.8, 0.9:7.146±0.8, 1:7.2±0.8, 1:7.2±0.8 · transp 0 · color #fe4a4a · rot -90 · Z 1 · squash 0.485±0.564 > 0.485±0.53
+- **FLAME SHARDS 2** @SlashTipT(Part 1.4,7,1.4) — tex `15413764911` (4x4 OneShot) · VelPar · LE 0 Br 14 · life 0.3..0.8 · EmitCount 10 · speed -100..100 · spread 15,15 · drag 8 · size 0:0±0.8, 0.1:3.455±0.8, 0.2:4.592±0.8, 0.3:5.341±0.8, 0.4:5.887±0.8, 0.5:6.3±0.8, 0.6:6.616±0.8, 0.7:6.855±0.8, 0.8:7.029±0.8, 0.9:7.146±0.8, 1:7.2±0.8, 1:7.2±0.8 · transp 0 · color #fe4a4a · rot -90 · Z 1 · squash 0.485±0.564 > 0.485±0.53

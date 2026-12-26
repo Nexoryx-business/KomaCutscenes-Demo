@@ -1,0 +1,21 @@
+# lava_floor
+
+The original numbers of the whole effect. The file here has the same size and speed, only its Brightness is lower.
+
+Original name in the notes: `FullMoveAssets/Skill FireBall/ReplicatedStorage/Assets/Skills/AoE31`. How to read the lines and how to resize: `../NOTES.md`.
+
+- **.87** @down — tex `17585857014` (4x4 OneShot) · VelPerp · LE 0.3 Br 40 · life 0.6..0.8 · EmitCount 1 · speed 0.002 · size 0:14, 0.1:14.646, 0.2:15.255, 0.3:15.824, 0.4:16.347, 0.5:16.817, 0.6:17.227, 0.7:17.564, 0.8:17.816, 0.9:17.963, 1:18 · transp 0 · color #af3118 · Z 1.74
+- **.45** @down — tex `13782885260` (4x4 OneShot) · VelPerp · LE 0.3 Br 40 · life 1..1.5 · EmitCount 1 · speed 0.002 · size 12 · transp 0 · color #d03718 · rot -360..360 · Z 0.9
+- **.15** @down — tex `9232117588` · VelPerp · LE 0 LI 1 · life 1..1.5 · EmitCount 1 · speed 0.002 · size 20 · transp 0:1, 0.101:0, 0.483:0, 1:1 · color #000000 · rot -360..360 · Z 0.3
+- **.11** @down — tex `17045677495` (4x4 OneShot) · VelPerp · LE 0.3 Br 40 · life 0.8..1 · EmitCount 1 · speed 0.002 · size 16 · transp 0 · color #d32f16 · rot -360..360 · Z 0.22
+- **rocs** @down — tex `8132607319` · Facing · LE -0.3 Br 1.1 · life 0.6..0.8 · EmitCount 6 · speed 70..90 · spread -75,75 · drag 6 · acc 0,-70,0 · size 0:0, 0.202:1.25±0.375, 0.335:1.625±0.313, 1:0 · transp 0 · color #ffc69e · rot -360..360 · Z -0.6
+- **ParticleEmitter** @down — tex `18255237647` · VelPerp · LE -0.3 Br 12 · life 1..1.3 · EmitCount 2 · speed 0.002 · spread -3,3 · size 0:12, 0.1:13.937, 0.2:15.765, 0.3:17.471, 0.4:19.04, 0.5:20.451, 0.6:21.68, 0.7:22.692, 0.8:23.447, 0.9:23.89, 1:24 · transp 0:1, 0.118:0.645±0.038, 1:1 · color #838383 · rot -360..360 · rotSpeed -330..300
+- **ParticleEmitter** @down — tex `17454975165` (4x4 OneShot) · VelPerp · LE 0.4 Br 18 · life 0.6..0.8 · EmitCount 2 · speed 0.002 · size 0:16, 0.1:17.291, 0.2:18.51, 0.3:19.648, 0.4:20.693, 0.5:21.634, 0.6:22.453, 0.7:23.128, 0.8:23.631, 0.9:23.926, 1:24 · transp 0 · color #ff4726 · rot -360..360 · Z 0.24
+- **25** @AoE31(Part 9.042,0.503,7.577) — tex `14106669939` (4x4 OneShot) · VelPerp · LE 0.4 Br 40 · life 1..1.5 · EmitCount 4 · speed 0.002 · size 0:4, 0.1:4.646, 0.2:5.255, 0.3:5.824, 0.4:6.347, 0.5:6.817, 0.6:7.226, 0.7:7.564, 0.8:7.816, 0.9:7.963, 1:8 · transp 0 · color #d1240d · rot -360..360 · Z 0.5
+- **ParticleEmitter** @AoE31(Part 9.042,0.503,7.577) — tex `13712000835` (8x8 OneShot) · Facing · LE 0.4 Br 12 · life 1..1.5 · EmitCount 16, delay 0.4 · speed 4 · spread -306,360 · drag 2 · size 0:2, 0.1:3.292, 0.2:4.51, 0.3:5.648, 0.4:6.693, 0.5:7.634, 0.6:8.453, 0.7:9.128, 0.8:9.631, 0.9:9.926, 1:10 · transp 0:1, 0.1:0.23±0.06, 0.35:0.262±0.048, 1:1 · color #000000 · rot -360..360 · rotSpeed -20..20 · Z -2
+- **ParticleEmitter** @AoE31(Part 9.042,0.503,7.577) — tex `16797830479` (8x8 OneShot) · VelPar · LE 0.3 Br 20 · life 1..1.8 · EmitCount 8 · speed 50 · drag 15 · size 6 · transp 0 · color #ff4120 · rot -90 · Z -1.6
+- **.3** @down2(ori 0,0,90) — tex `16797881832` (4x4 OneShot) · VelPar · LE 0.3 Br 25.8 · life 0.6..0.8 · EmitCount 8 · speed 50..90 · spread 360,5 · drag 6 · size 2 · transp 0 · color #cf391f · Z 0.6 · squash -1 · Locked
+- **.45** @down2(ori 0,0,90) — tex `17061913962` · Facing · LE 0.6 Br 8.8 · life 1..1.5 · EmitCount 8 · speed 24..50 · spread -360,8 · drag 4 · size 0:0, 0.298:0.625±0.25, 1:0 · transp 0 · color #ff3c15 · Z 0.9
+- **.23** @down2(ori 0,0,90) — tex `7246982406` · VelPar · LE 0.3 Br 30 · life 0.6..0.8 · EmitCount 6 · speed 36..50 · spread 360,5 · drag 3.4 · size 0:0, 0.188:0.875±0.5, 0.418:1.375±0.75, 1:0 · transp 0 · color #ff3c1a · rot -90 · Z 0.46 · squash 1
+- **-.3** @down2(ori 0,0,90) — tex `13712007292` (4x4 OneShot) · Facing · LE 0.3 Br 12 · life 1..1.5 · EmitCount 12 · speed 24..50 · spread 360,8 · drag 4 · acc 0,8,0 · size 0:2, 0.1:2.323, 0.2:2.628, 0.3:2.912, 0.4:3.173, 0.5:3.409, 0.6:3.613, 0.7:3.782, 0.8:3.908, 0.9:3.982, 1:4 · transp 0:1, 0.097:0.601±0.06, 1:1 · color #ff3c15 · rot -360..360 · rotSpeed -40..40 · Z -0.6
+- **.5** @down2(ori 0,0,90) — tex `16860424478` (4x4 OneShot) · VelPar · LE 0.3 Br 28 · life 0.6..0.8 · EmitCount 8 · speed 50..90 · spread 360,8 · drag 6 · size 0:0, 0.266:1.625±0.375, 0.52:2.875±0.282, 1:2.875±0.125 · transp 0 · color #c83b18 · rot -90 · Z 0.8 · squash 1

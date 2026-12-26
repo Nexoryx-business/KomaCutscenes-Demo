@@ -1,0 +1,15 @@
+MATRIX BREACH
+
+On the computer where it was made: just open MatrixBreach.rbxlx in Roblox Studio.
+
+On another computer:
+1. Find Roblox Studio's "content" folder.
+   Windows: right-click the Roblox Studio shortcut > Open file location. If that shows another shortcut, do it again.
+   The folder that holds RobloxStudioBeta.exe also holds "content".
+2. Copy the whole "mb10" folder from this zip into "content", so that you get content/mb10/...
+3. Open MatrixBreach.rbxlx in Studio. If Studio was already open, restart it first.
+
+Play, then press M to start the sequence. Press R to restore the map.
+
+A Studio update can create a new content folder: copy mb10 again if the meshes disappear.
+The meshes and sounds load from this folder only, so a published game will not show them until they are uploaded to Roblox.

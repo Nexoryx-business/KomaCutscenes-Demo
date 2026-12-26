@@ -1,0 +1,16 @@
+# slash_long
+
+The original numbers of the whole effect. The file here has the same size and speed, only its Brightness is lower.
+
+Original name in the notes: `FullMoveAssets/Particles/Yinlin/M1/m2`. How to read the lines and how to resize: `../NOTES.md`.
+
+- **SmokeDark (5)** ×5 @3 parents — tex `10180479311` · Facing · LE 0 · life 1..1.55 · EmitCount 7 · speed 5..20 · spread 0,20 · drag 5 · size 0:0±0.5, 0.1:1.2±0.5, 0.2:1.594±0.5, 0.3:1.855±0.5, 0.4:2.044±0.5, 0.5:2.188±0.5, 0.6:2.297±0.5, 0.7:2.38±0.5, 0.8:2.441±0.5, 0.9:2.481±0.5, 1:2.5±0.5, 1:2.5±0.5 · transp 0.93 > 1 · color #000001 · rot -360..360 · rotSpeed -100..100 · Z -0.001 · Locked
+- **Specs (5)** ×5 @3 parents — tex `15841621175` (8x8 OneShot) · Facing · LE 0 Br 15 · life 0.3..1.3 · EmitCount 2 · speed 5..20 · drag 5 · size 0:0, 0.248:0.4±0.1, 1:0 · transp 0 · color 0:#a470fe, 0.712:#040100, 1:#000000 · rot -360..360 · rotSpeed -300..300 · Z 1 · squash -0.3
+- **Specs (10)** ×10 @3 parents — tex `9997556038` · Facing · LE 0 Br 15 · life 0.3..1.3 · EmitCount 2 · speed 5..20 · drag 5 · size 0:0, 0.248:0.7±0.2, 1:0 · transp 0 · color 0:#a470fe, 0.712:#040100, 1:#000000 · rot -360..360 · rotSpeed -300..300 · Z 1 · squash -0.3
+- **FLAME SHARDS** @Attachment(ori 0,0,-75) — tex `15413764911` (4x4 OneShot) · VelPar · LE 0 Br 15 · life 0.4 · EmitCount 1 · speed 8.5 · drag 8 · size 0:0, 0.1:2.447, 0.2:3.252, 0.3:3.783, 0.4:4.17, 0.5:4.463, 0.6:4.686, 0.7:4.856, 0.8:4.979, 0.9:5.062, 1:5.1, 1:5.1 · transp 0 · color 0:#a470fe, 0.38:#a470fe, 0.679:#030100, 1:#000000 · rot -90 · Z 0.2 · squash 0.8
+- **FLAME SHARDS** @Attachment(ori 12.953,-59.133,-82.369) — tex `15413764911` (4x4 OneShot) · VelPar · LE 0 Br 15 · life 0.55 · EmitCount 1 · speed 8.5 · drag 8 · size 0:0, 0.1:2.447, 0.2:3.252, 0.3:3.783, 0.4:4.17, 0.5:4.463, 0.6:4.686, 0.7:4.856, 0.8:4.979, 0.9:5.062, 1:5.1, 1:5.1 · transp 0 · color 0:#a470fe, 0.38:#a470fe, 0.679:#030100, 1:#000000 · rot -90 · Z 0.2 · squash 0.8
+- **slash** @Attachment(ori 0,0,-75) — tex `17325340717` (4x4 OneShot) · VelPerp · LE -1 Br 12 · life 0.4 · EmitCount 1 · speed 0.002 · spread 1.5,1.5 · size 13.6 · transp 0 · color #a470fe · rot 80
+- **slash 6** @Attachment(ori 0,0,-75) — tex `15594482786` (4x4 OneShot) · VelPerp · LE -1 Br 5 · life 0.65 · EmitCount 1 · speed 0.002 · size 11.9 · transp 0:1, 0.501:0.85, 1:1 · color #000000 · rot 100 · Z -0.1
+- **ParticleEmitter** @Attachment(ori 0,180,75) — tex `17325409764` · VelPerp · LE -10 Br 7 · life 0.25 · EmitCount 1 · speed 0.002 · spread 1.5,1.5 · size 11.9 · transp 0:1, 0.19:0, 0.599:0, 1:1 · color #a470fe · rot 260 · rotSpeed 600
+- **ParticleEmitter** @Attachment(ori 0,180,75) — tex `17325373335` · VelPerp · LE 0 Br 14 · life 0.25 · EmitCount 1 · speed 0.002 · spread 1.5,1.5 · size 11.9 · transp 0:1, 0.19:0, 0.801:0, 1:1 · color 0:#a470fe, 0.428:#a470fe, 1:#000000 · rot 290 · rotSpeed 600
+- **FLAME SHARDS** @Attachment(ori 6.979,-27.185,-76.689) — tex `15413764911` (4x4 OneShot) · VelPar · LE 0 Br 15 · life 0.5 · EmitCount 1 · speed 8.5 · drag 8 · size 0:0, 0.1:2.447, 0.2:3.252, 0.3:3.783, 0.4:4.17, 0.5:4.463, 0.6:4.686, 0.7:4.856, 0.8:4.979, 0.9:5.062, 1:5.1, 1:5.1 · transp 0 · color 0:#a470fe, 0.38:#a470fe, 0.679:#030100, 1:#000000 · rot -90 · Z 0.2 · squash 0.8

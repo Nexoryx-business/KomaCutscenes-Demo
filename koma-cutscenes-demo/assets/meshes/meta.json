@@ -1,0 +1,147 @@
+{
+ "Spike_A": {
+  "g": "spike",
+  "i": 1,
+  "material": null,
+  "closed": false,
+  "len": 100.0
+ },
+ "Spike_B": {
+  "g": "spike",
+  "i": 2,
+  "material": null,
+  "closed": false,
+  "len": 100.0
+ },
+ "Spike_C": {
+  "g": "spike",
+  "i": 3,
+  "material": null,
+  "closed": false,
+  "len": 100.0
+ },
+ "Spike_D": {
+  "g": "spike",
+  "i": 4,
+  "material": null,
+  "closed": false,
+  "len": 100.0
+ },
+ "Core": {
+  "g": "core",
+  "i": 1,
+  "material": null,
+  "closed": false
+ },
+ "Heart": {
+  "g": "core",
+  "i": 2,
+  "material": null,
+  "closed": false
+ },
+ "Ring": {
+  "g": "ring",
+  "i": 1,
+  "material": null,
+  "closed": false,
+  "r": 50.0
+ },
+ "Ground": {
+  "g": "ring",
+  "i": 2,
+  "material": null,
+  "closed": false,
+  "r": 50.0
+ },
+ "Crest": {
+  "g": "ring",
+  "i": 3,
+  "material": null,
+  "closed": false,
+  "r": 50.0
+ },
+ "Debris_A": {
+  "g": "debris",
+  "i": 1,
+  "material": null,
+  "closed": false
+ },
+ "Debris_B": {
+  "g": "debris",
+  "i": 2,
+  "material": null,
+  "closed": false
+ },
+ "Debris_C": {
+  "g": "debris",
+  "i": 3,
+  "material": null,
+  "closed": false
+ },
+ "Debris_D": {
+  "g": "debris",
+  "i": 4,
+  "material": null,
+  "closed": false
+ },
+ "Debris_E": {
+  "g": "debris",
+  "i": 5,
+  "material": null,
+  "closed": false
+ },
+ "Debris_F": {
+  "g": "debris",
+  "i": 6,
+  "material": null,
+  "closed": false
+ },
+ "Debris_G": {
+  "g": "debris",
+  "i": 7,
+  "material": null,
+  "closed": false
+ },
+ "Shell_1": {
+  "g": "shell",
+  "i": 1,
+  "material": null,
+  "closed": false,
+  "r": 30.0
+ },
+ "Shell_2": {
+  "g": "shell",
+  "i": 2,
+  "material": null,
+  "closed": false,
+  "r": 30.0
+ },
+ "Shell_3": {
+  "g": "shell",
+  "i": 3,
+  "material": null,
+  "closed": false,
+  "r": 30.0
+ },
+ "Shell_4": {
+  "g": "shell",
+  "i": 4,
+  "material": null,
+  "closed": false,
+  "r": 30.0
+ },
+ "Shell_5": {
+  "g": "shell",
+  "i": 5,
+  "material": null,
+  "closed": false,
+  "r": 30.0
+ },
+ "Shell_6": {
+  "g": "shell",
+  "i": 6,
+  "material": null,
+  "closed": false,
+  "r": 30.0
+ }
+}
